@@ -1,5 +1,6 @@
 # Release 1.3 - in via di sviluppo
 * Supporto di utenti non operativi
+* Bottone per azione automatica da smartphone, e.g. In Arrivo
 
 # Release 1.2 - Settembre 2016
 * Calendario degli stati predefiniti
