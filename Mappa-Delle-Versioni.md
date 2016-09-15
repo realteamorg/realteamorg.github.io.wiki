@@ -5,7 +5,7 @@
 * Calendario degli stati predefiniti
 * Configurazione di stati predefiniti nel calendario
 * Azioni predefinite del calendario gestite automaticamente dal sistema
-* Dashboard in tempo reale amministrativa permette di eseguire azioni su qualsiasi utente
+* Dashboard amministrativa permette di eseguire azioni su qualsiasi utente in tempo reale
 * Dashboard analitica per l'analisi del calendario
 * Gestione del calendario da PC
 * Granularita` flessibile degli intervalli nel calendario, e.g. 15 min, 30 min, 60 min, etc...
