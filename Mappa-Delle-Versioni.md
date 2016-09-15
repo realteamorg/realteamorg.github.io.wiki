@@ -21,7 +21,7 @@
 * Visualizzazione della situazione delle squadre riassuntiva e dettagliata da smartphone
 * Introduzione di utenti e massimo numero di connessioni in tempo reale per utente
 * Dashboard mostra tooltips con dettagli sulla durata degli stati del calendario
-* Dashboard mostra note dagli stati pianificati dagli utenti, e.g. sostituzione, ferie, etc...
+* Dashboard mostra note dagli stati pianificati degli utenti, e.g. sostituzione, ferie, etc...
 
 # Release 1.0 - Maggio 2016
 * Applicazione mobile con azioni di stato da smartphone
