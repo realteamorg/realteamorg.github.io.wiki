@@ -3,16 +3,22 @@
 
 # Release 1.2 - Settembre 2016
 * Calendario degli stati predefiniti
-* Supporto di stati predefiniti programmati nel calendario e gestiti automaticamente dal sistema
+* Configurazione di stati predefiniti nel calendario
+* Azioni predefinite del calendario gestite automaticamente dal sistema
 * Dashboard in tempo reale amministrativa permette di eseguire azioni su qualsiasi utente
 * Dashboard analitica per l'analisi del calendario
 * Gestione del calendario da PC
+* Granularita` flessibile degli intervalli nel calendario, e.g. 15 min, 30 min, 60 min, etc...
+* Introduzione di ruoli e privilegi
 
 # Release 1.1 - Luglio 2016
 * Calendario degli stati pianificati
-* Supporto di stati pianificati creati dagli utenti e gestiti automaticamente dal sistema
+* Stati pianificati creati dagli utenti nel calendario
+* Azioni pianificate del calendario gestite automaticamente dal sistema
+* Sostituzione di stati pianificati tra due utenti
 * Raggruppamento degli utenti in squadre
-* Visualizzazione della situazione delle squadre da smartphone
+* Visualizzazione della situazione delle squadre riassuntiva e dettagliata da smartphone
+* Introduzione di utenti e massimo numero di connessioni in tempo reale per utente
 
 # Release 1.0 - Maggio 2016
 * Applicazione mobile con azioni di stato da smartphone
