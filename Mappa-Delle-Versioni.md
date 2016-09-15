@@ -24,6 +24,8 @@
 
 # Release 1.0 - Maggio 2016
 * Applicazione mobile con azioni di stato da smartphone
-* Dashboard visualizza cambiamenti di stato da PC in tempo reale
-* Configurazione flessibile di utenti, stati e azioni (incluso l'ordine dei bottoni d'azione)
 * Supporto di stati operativi modificati manualmente dagli utenti
+* Dashboard visualizza cambiamenti di stato da PC in tempo reale
+* Configurazione flessibile di utenti, stati e azioni
+* Configurazione dell'ordine di visualizzazione di utenti, stati e azioni
+
