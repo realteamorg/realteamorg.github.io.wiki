@@ -1,18 +1,23 @@
-# Pacchetto Base (fino a 20 utenti)
+# Pacchetto Base (fino a 20 utenti) - 100 Euro/mese
 
-    mobile
-    stati operativi (numero di oggetti / stati / azioni?)
-    dashboard (no real time, read only)
+* Applicazione Mobile per smartphone con gestione stati operativi (senza calendario)
+* Configurazione iniziale di utenti, stati operativi, azioni
+* Supporto di una riconfigurazione al mese di utenti, stati, azioni
 
-# Pacchetto Intermedio (fino a 50 utenti)
+# Pacchetto Intermedio (fino a 50 utenti) - 200 Euro/mese
 
-    base +
-    calendario (stati pianificati)
-    dashboard (real time, readonly)
+* Pacchetto Base
+* Applicazione Dashboard in tempo reale da PC
+* Calendario degli stati pianificati
+* Gestione del calendario da applicazione Mobile (smartphone)
+* Supporto all'uso del calendario
 
-# Pacchetto Avanzato (utenti illimitati)
+# Pacchetto Avanzato (utenti illimitati) - 300 Euro/mese
 
-    intermedio
-    calendario (stati predefiniti)
-    dashboard amministrativa
-    dashboard analitica
+* Pacchetto Intermedio
+* Applicazione Dashboard amministrativa in tempo reale da PC
+* Applicazione Calendario per gestire gli stati pianificati e predefiniti da PC
+* Applicazione Analitica per l'analisi del calendario
+* Calendario degli stati predefiniti
+* Configurazione degli stati predefiniti, e.g. turni di squadra
+* Supporto di una riconfigurazione al mese di stati predefiniti
