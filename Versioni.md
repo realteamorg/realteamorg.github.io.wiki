@@ -1,5 +1,4 @@
 # Release 1.3 - in via di sviluppo
-* Supporto di utenti non operativi
 
 # Release 1.2 - Settembre 2016
 * Calendario degli stati predefiniti
@@ -11,6 +10,7 @@
 * Granularita` flessibile degli intervalli nel calendario, e.g. 15 min, 30 min, 60 min, etc...
 * Introduzione di ruoli e privilegi
 * Azione automatica da smartphone per accettare chiamata con un click
+* Supporto di utenti non operativi
 
 # Release 1.1 - Luglio 2016
 * Calendario degli stati pianificati
