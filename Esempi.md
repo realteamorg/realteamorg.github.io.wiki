@@ -1,4 +1,3 @@
-***
 [Gestione del livello di carburante nei mezzi](#mezzi)<br>
 [Notifica via SMS o Email](#notifica)<br>
 ***
