@@ -1,4 +1,6 @@
 # Release 1.3 - in via di sviluppo
+* Amministrazione degli stati e del calendario di tutti gli utenti
+* Notifica via SMS manuale o automatica in base a cambiamenti di stato
 
 # Release 1.2 - Settembre 2016
 * Calendario degli stati predefiniti
