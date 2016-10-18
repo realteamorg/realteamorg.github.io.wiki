@@ -1,7 +1,6 @@
-### Sommario degli esempi
+***
 [Gestione del livello di carburante nei mezzi](#mezzi)<br>
 [Notifica via SMS o Email](#notifica)<br>
-
 ***
 
 # Gestione del livello di carburante nei mezzi <a name="mezzi"/>
