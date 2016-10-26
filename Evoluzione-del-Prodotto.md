@@ -1,7 +1,7 @@
 # Release 1.3 - in via di sviluppo
 * Amministrazione degli stati e del calendario di tutti gli utenti
 * Notifica via SMS manuale o automatica in base a cambiamenti di stato
-* Applicazione per la gestione del livello di carburante nei mezzi
+* Supporto di applicazioni multiple (e.g. gestione del livello di carburante nei mezzi)
 
 # Release 1.2 - Settembre 2016
 * Calendario degli stati predefiniti
