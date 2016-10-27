@@ -6,3 +6,4 @@ Qui trovate informazioni dettagliate sul servizio, esempi di utilizzo, risposte 
 1. [Esempi](https://github.com/realteamorg/realteamorg.github.io/wiki/Esempi)
 2. [Pacchetti Funzionali](https://github.com/realteamorg/realteamorg.github.io/wiki/Pacchetti-Funzionali)
 3. [Evoluzione](https://github.com/realteamorg/realteamorg.github.io/wiki/Evoluzione)
+4. [Domande frequenti - FAQ](https://github.com/realteamorg/realteamorg.github.io/wiki/Domande-Frequenti---FAQ)
