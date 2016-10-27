@@ -1,11 +1,11 @@
 Seguono una serie di esempi nell'ambito del processo di collaborazione delle squadre d'intervento come i Vigili del Fuoco, la Croce Rossa, etc.
 
-[Risposta alla chiamata di intervento](#intervento)<br>
+[Risposta alla chiamata di emergenza](#intervento)<br>
 [Gestione del livello di carburante nei mezzi](#mezzi)<br>
 [Notifica via SMS o Email](#notifica)<br>
 ***
 
-# Risposta alla chiamata di intervento <a name="intervento"/>
+# Risposta alla chiamata di emergenza <a name="intervento"/>
 
 In assenza d'intervento il personale operativo non esegue azioni particolari e la RealTeam Dashboard in sede mostra la disponibilita' delle risorse in base ai turni e le pianificazioni del calendario. Appena arriva una chiamata, il vigile di turno mette in atto la seguente procedura utilizzando il proprio smartphone:
 
