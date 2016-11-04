@@ -36,7 +36,7 @@ trasmesse _manualmente_ al personale per le azioni successive.
 
 Con RealTeam _Mobile_, il medico durante il giro definisce la situazione di ogni paziente e aggiunge
 istruzioni particolari con **pochi clicks** dal suo **smartphone**. Queste informazioni
-vengono trasmesse **in tempo reale** alla _Dashboard_ disponibile nell'area operativa
+vengono trasmesse **in tempo reale** alla _Dashboard delle degenze_ disponibile nell'area operativa
 del reparto. Alla fine del giro la Dashboard mostra la situazione globale di degenza
 e le azioni necessarie. Non c'e' bisogno di altri interventi manuali per gestire e
 comunicare le azioni necessarie. Il personale del reparto esegue le prescrizioni e
