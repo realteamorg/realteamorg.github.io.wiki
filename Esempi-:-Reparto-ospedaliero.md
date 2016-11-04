@@ -39,7 +39,7 @@ istruzioni particolari con **pochi clicks** dal suo **smartphone**. Queste infor
 vengono trasmesse **in tempo reale** alla _Dashboard delle degenze_ disponibile nell'area operativa
 del reparto. Alla fine del giro la Dashboard mostra la situazione globale di degenza
 e le azioni necessarie. Non c'e' bisogno di altri interventi manuali per gestire e
-comunicare le azioni necessarie. Il personale del reparto esegue le prescrizioni e
+comunicare le azioni successive. Il personale del reparto esegue le prescrizioni e
 man mano aggiorna la situazione di degenza di ogni paziente.
 
 Con RealTeam, il **giro** come processo altamente collaborativo diventa piu' focalizzato e consistente,
