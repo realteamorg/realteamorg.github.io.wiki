@@ -1,9 +1,32 @@
 Seguono una serie di esempi nell'ambito del processo di collaborazione delle squadre d'intervento come i Vigili del Fuoco, la Croce Rossa, etc.
 
+[Pianificazione della disponibilita'](#pianificazione)<br>
 [Risposta alla chiamata di emergenza](#intervento)<br>
 [Gestione del livello di carburante nei mezzi](#mezzi)<br>
 [Notifica via SMS o Email](#notifica)<br>
 ***
+
+# Pianificazione della disponibilita' <a name="pianificazione"/>
+
+Ai fini di una migliore collaborazione ed organizzazione, 
+le squadre pianificano la disponibilita' delle proprie risorse utilizzando
+un cosidetto **foglione** o **listone**, cioe' uno spreadsheet (e.g. Excel, Google Sheet...) che
+definisce non solo i **turni**, ma anche le variazioni che includono
+**sostituzioni**, **ferie**, **trasferte**, etc. Questa soluzione consuma molto tempo
+sia in termini di aggiornamento manuale che di comunicazione alle risorse della squadra, 
+tipicamente effettuata con telefonate o servizi di messaggistica come WhatsApp.
+
+La funzione Calendario di RealTeam permette di definire i turni periodici
+nella fase iniziale di configurazione. In seguito, i singoli utenti o risorse di squadra 
+inseriscono variazioni per segnalare periodi di disponibilita' o assenza 
+che abbiano **precedenza sui turni**, come sostituzioni, ferie, etc. 
+RealTeam gestisce automaticamente il passaggio da turni predefiniti a
+periodi di disponiblita' pianificati, mostrando le transizioni sulla
+**Dashboard in tempo reale**. Inoltre, quando avviene una transizione,
+gli utenti (solo quelli interessati!) possono essere avvisati via Email o SMS.
+
+Il risultato e' un processo collaborativo piu' semplice, consistente e focalizzato
+che genera maggiore trasparenza di comunicazione e risparmio di tempo di gestione.
 
 # Risposta alla chiamata di emergenza <a name="intervento"/>
 
