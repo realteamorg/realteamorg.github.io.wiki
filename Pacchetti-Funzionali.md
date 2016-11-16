@@ -9,7 +9,7 @@
 * Pacchetto Base
 * Applicazione Dashboard in tempo reale da PC
 * Calendario degli stati pianificati
-* Gestione del calendario da applicazione Mobile (smartphone)
+* Gestione del calendario personale da applicazione Mobile (smartphone)
 * Supporto all'uso del calendario
 
 # Pacchetto Avanzato (utenti illimitati)
