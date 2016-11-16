@@ -21,4 +21,4 @@
 * Calendario degli stati predefiniti
 * Amministrazione dello stato e del calendario di tutti gli utenti da Mobile
 * Configurazione degli stati predefiniti, e.g. turni di squadra
-* Supporto di una riconfigurazione al mese di stati predefiniti
+* Supporto della riconfigurazione di stati predefiniti
