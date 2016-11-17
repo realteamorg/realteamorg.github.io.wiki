@@ -1,4 +1,5 @@
 # Release 1.3 - in via di sviluppo
+* Analisi della disponibilita giornaliera, settimanale e mensile
 * Amministrazione degli stati e del calendario di tutti gli utenti
 * Notifica via SMS manuale o automatica in base a cambiamenti di stato
 * Supporto di applicazioni multiple (e.g. vigili, mezzi... oppure medici, letti...)
