@@ -1,7 +1,9 @@
-# Release 1.3 - in via di sviluppo
+# Release 1.4 - in via di sviluppo
+* Notifica via SMS manuale o automatica in base a cambiamenti di stato
+
+# Release 1.3 - Dicembre 2016
 * Analisi della disponibilita giornaliera, settimanale e mensile
 * Amministrazione degli stati e del calendario di tutti gli utenti
-* Notifica via SMS manuale o automatica in base a cambiamenti di stato
 * Supporto di applicazioni multiple (e.g. vigili, mezzi... oppure medici, letti...)
 
 # Release 1.2 - Settembre 2016
