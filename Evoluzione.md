@@ -1,6 +1,3 @@
-# RealTeam 1.4 - in via di sviluppo
-* Notifica via SMS manuale o automatica in base a cambiamenti di stato
-
 # RealTeam 1.3 - Dicembre 2016
 ### Analisi della disponibilita'
 La Dashboard Analitica e' stata migliorata con funzioni per analizzare la disponibilita' a medio e lungo termine. L'utente sceglie il periodo di analisi, cioe' Istante, Giorno, Settimana o Mese, e la Dashboard adatta la visualizzazione della disponibilita' pianificata nel calendario al periodo scelto. Questo tipo di analisi e reportistica e' molto diffuso in vari tipi di processi collaborativi.
