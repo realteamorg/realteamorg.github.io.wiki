@@ -2,9 +2,11 @@
 * Notifica via SMS manuale o automatica in base a cambiamenti di stato
 
 # RealTeam 1.3 - Dicembre 2016
-* Analisi della disponibilita giornaliera, settimanale e mensile
-* Supporto di applicazioni multiple (e.g. vigili, mezzi... oppure medici, letti...)
-* Amministrazione di tutti gli oggetti monitorati da smartphone (e.g. vigili, mezzi, letti...)
+### Analisi della disponibilita'
+La Dashboard Analitica e' stata migliorata con funzioni per analizzare la disponibilita' a medio e lungo termine. L'utente sceglie il periodo di analisi, cioe' Istante, Giorno, Settimana o Mese, e la Dashboard adatta la visualizzazione della disponibilita' pianificata nel calendario al periodo scelto. Questo tipo di analisi e reportistica e' molto diffuso in vari tipi di processi collaborativi.
+
+### Supporto di applicazioni multiple (e.g. vigili, mezzi... oppure medici, letti...)
+### Amministrazione di tutti gli oggetti monitorati da smartphone (e.g. vigili, mezzi, letti...)
 
 # RealTeam 1.2 - Settembre 2016
 * Calendario degli stati predefiniti
