@@ -5,8 +5,8 @@ La Dashboard Analitica e' stata migliorata con funzioni per analizzare la dispon
 ### 2. Supporto di applicazioni multiple
 Con le applicazioni multiple un cliente puo' gestire processi collaborativi di varie tipologie. Per esempio, una squadra di vigili del fuoco implementa la gestione degli interventi e dei turni come applicazione primaria e la gestione dei mezzi come applicazione secondaria. Un vigile passa dalla gestione del proprio stato alla gestione dello stato dei mezzi con un semplice click. In un altro esempio, un reparto di ospedale gestisce non solo i turni (guardie) e la disponibilita' del personale ma anche lo stato delle degenze (letti e pazienti). Processi collaborativi diversi vengono gestiti e integrati utilizzando lo stesso paradigma operativo a vantaggio degli utenti che non devono imparare applicazioni diverse. 
 
-### 2. Amministrazione degli oggetti con stato
-Gli utenti amministrativi hanno la possibilita' di selezionare un qualunque oggetto del processo collaborativo e modificarne lo stato operativo e pianificato da smartphone. Per esempio, un vigile gestisce lo stato e il calendario di qualunque mezzo... ma puo` anche gestire lo stato e il calendario di altri vigili.
+### 2. Funzioni amministrative
+Gli utenti con privilegi amministrativi hanno la possibilita' di selezionare un qualunque oggetto del processo collaborativo e modificarne lo stato operativo e pianificato da smartphone. Per esempio, un vigile gestisce lo stato e il calendario di qualunque mezzo... ma puo` anche gestire lo stato e il calendario di altri vigili.
 
 # RealTeam 1.2 - Settembre 2016
 * Calendario degli stati predefiniti
