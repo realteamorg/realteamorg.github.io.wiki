@@ -1,12 +1,12 @@
-# Release 1.4 - in via di sviluppo
+# RealTeam 1.4 - in via di sviluppo
 * Notifica via SMS manuale o automatica in base a cambiamenti di stato
 
-# Release 1.3 - Dicembre 2016
+# RealTeam 1.3 - Dicembre 2016
 * Analisi della disponibilita giornaliera, settimanale e mensile
 * Supporto di applicazioni multiple (e.g. vigili, mezzi... oppure medici, letti...)
 * Amministrazione di tutti gli oggetti monitorati da smartphone (e.g. vigili, mezzi, letti...)
 
-# Release 1.2 - Settembre 2016
+# RealTeam 1.2 - Settembre 2016
 * Calendario degli stati predefiniti
 * Configurazione di stati predefiniti nel calendario
 * Azioni predefinite del calendario gestite automaticamente dal sistema
@@ -18,7 +18,7 @@
 * Azione automatica da smartphone per accettare chiamata con un click
 * Supporto di utenti non operativi
 
-# Release 1.1 - Luglio 2016
+# RealTeam 1.1 - Luglio 2016
 * Calendario degli stati pianificati
 * Stati pianificati creati dagli utenti nel calendario
 * Azioni pianificate del calendario gestite automaticamente dal sistema
@@ -29,7 +29,7 @@
 * Dashboard mostra tooltips con dettagli sulla durata degli stati del calendario
 * Dashboard mostra note dagli stati pianificati degli utenti, e.g. sostituzione, ferie, etc...
 
-# Release 1.0 - Maggio 2016
+# RealTeam 1.0 - Maggio 2016
 * Applicazione mobile con azioni di stato da smartphone
 * Supporto di stati operativi modificati manualmente dagli utenti
 * Dashboard visualizza cambiamenti di stato da PC in tempo reale
