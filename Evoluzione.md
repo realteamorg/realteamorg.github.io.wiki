@@ -3,7 +3,7 @@
 
 # Release 1.3 - Dicembre 2016
 * Analisi della disponibilita giornaliera, settimanale e mensile
-* Amministrazione degli stati e del calendario di tutti gli utenti
+* Amministrazione degli stati e del calendario di tutti gli utenti da smartphone
 * Supporto di applicazioni multiple (e.g. vigili, mezzi... oppure medici, letti...)
 
 # Release 1.2 - Settembre 2016
