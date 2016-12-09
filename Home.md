@@ -6,7 +6,7 @@ Qui trovate informazioni dettagliate sul servizio, esempi di utilizzo, risposte 
 
 ## Sommario dei contenuti
 1. [Esempi Ospedale](https://github.com/realteamorg/realteamorg.github.io/wiki/Esempi-:-Reparto-ospedaliero)
-2. [Esempi Intervento](https://github.com/realteamorg/realteamorg.github.io/wiki/Esempi-:-Reparto-ospedaliero)
+2. [Esempi Intervento](https://github.com/realteamorg/realteamorg.github.io/wiki/Esempi-:-Squadra-d'intervento)
 3. [Pacchetti Funzionali](https://github.com/realteamorg/realteamorg.github.io/wiki/Pacchetti-Funzionali)
 4. [Evoluzione](https://github.com/realteamorg/realteamorg.github.io/wiki/Evoluzione)
 5. [Domande frequenti - FAQ](https://github.com/realteamorg/realteamorg.github.io/wiki/Domande-Frequenti---FAQ)
