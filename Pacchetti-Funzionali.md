@@ -9,7 +9,7 @@ Ideale per risorse distribuite senza controllo centrale. L'applicazione Mobile p
 * Totali stati operativi
 * Dashboard per smartphone
 
-***
+
 
 # Pacchetto Intermedio - €20/mese
 Ideale per squadre con coordinamento centrale delle operazioni e gestione manuale dei turni. Il Calendario permette di programmare la collaborazione di squadra agendo sugli stati pianificati, mentre la Dashboard in Tempo Reale fornisce una visione globale istantanea dell'operativita' della squadra.
@@ -28,15 +28,21 @@ Ideale per squadre con coordinamento centrale delle operazioni e gestione manual
 * Amministrazione degli stati dalla sede centrale
 
 
-***
 
-# Pacchetto Avanzato
+# Pacchetto Avanzato - €40/mese
+Ideale per processi collaborativi che oltre al monitoraggio istantaneo in tempo reale richiedono l'analisi della pianificazione e operativita' passata o futura. Turni complessi sono predefiniti nel sistema per il medio-lungo termine. La Dashboard Analitica permette di visualizzare gli stati predefiniti e pianificati nel tempo e di generare tabelle di gestione giornaliere, settimanali e mensili.
 
-* Pacchetto Intermedio +
-* Applicazione Dashboard amministrativa in tempo reale da PC
-* Applicazione Calendario per gestire gli stati pianificati e predefiniti da PC
-* Applicazione Analitica per l'analisi del calendario
-* Calendario degli stati predefiniti
-* Amministrazione dello stato e del calendario di tutti gli utenti da Mobile
-* Configurazione degli stati predefiniti, e.g. turni di squadra
-* Supporto della riconfigurazione di stati predefiniti
+### Configurazione (Intermedio +)
+* Configurazione di stati predefiniti (turni complessi) e corrispondenti azioni
+* Riconfigurazione periodica degli stati predefiniti (turni), e.g. annuale
+
+### Mobile (Intermedio +)
+* Amministrazione dello stato e del calendario di tutti gli utenti
+
+### Dashboard in Tempo Reale (Intermedio +)
+* Come Intermedio
+
+### Dashboard Analitica
+* Visualizzazione degli stati del calendario nel tempo
+* Aggregazione per istante, giorno, settimana, mese
+
