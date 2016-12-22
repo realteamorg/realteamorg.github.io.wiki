@@ -30,7 +30,7 @@ Ideale per squadre con coordinamento centrale delle operazioni e gestione manual
 
 
 # Pacchetto Avanzato - €40/mese
-Ideale per processi collaborativi che oltre al monitoraggio istantaneo in tempo reale richiedono l'analisi della pianificazione e operativita' passata o futura. Turni complessi sono predefiniti nel sistema per il medio-lungo termine. La Dashboard Analitica permette di visualizzare gli stati predefiniti e pianificati nel tempo e di generare tabelle di gestione giornaliere, settimanali e mensili.
+Ideale per processi collaborativi che oltre al monitoraggio istantaneo in tempo reale richiedono l'analisi della pianificazione e operativita' passata o futura. Turni complessi sono predefiniti nel sistema per il medio-lungo termine. La Dashboard Analitica permette di visualizzare gli stati predefiniti e pianificati nel tempo.
 
 ### Configurazione (Intermedio +)
 * Configurazione di stati predefiniti (turni complessi) e corrispondenti azioni
@@ -40,9 +40,12 @@ Ideale per processi collaborativi che oltre al monitoraggio istantaneo in tempo 
 * Amministrazione dello stato e del calendario di tutti gli utenti
 
 ### Dashboard in Tempo Reale (Intermedio +)
-* Come Intermedio
+* Come pacchetto Intermedio
 
 ### Dashboard Analitica
 * Visualizzazione degli stati del calendario nel tempo
-* Aggregazione per istante, giorno, settimana, mese
+* Tabelle di gestione per istante, giorno, settimana, mese
 
+### Calendario PC
+* Gestione del calendario personale da PC
+* Interfaccia funzionale piu' ampia e comoda da usare rispetto allo smartphone
