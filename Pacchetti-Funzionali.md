@@ -28,7 +28,7 @@ Ideale per squadre con limitato coordinamento centrale delle operazioni e gestio
 
 
 # Pacchetto Avanzato - €40/mese
-Ideale per processi collaborativi che oltre al monitoraggio istantaneo e al coordinamento centrale in tempo reale richiedono l'analisi della pianificazione e operativita' passata o futura. Turni complessi sono predefiniti nel sistema per il medio-lungo termine. La Dashboard Analitica permette di visualizzare gli stati predefiniti e pianificati nel tempo.
+Ideale per processi collaborativi che oltre al monitoraggio istantaneo e al coordinamento centrale in tempo reale richiedono l'analisi della pianificazione e operativita' passata o futura. Turni complessi sono predefiniti nel sistema per il medio-lungo termine. La Dashboard Analitica permette di visualizzare gli stati predefiniti e pianificati nel tempo. La Dashboard in Tempo Reale permette di agire sullo stato di ogni utente.
 
 ### Configurazione (Intermedio +)
 * Configurazione di stati predefiniti (turni complessi) e corrispondenti azioni
