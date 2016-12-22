@@ -16,7 +16,6 @@ Ideale per squadre con coordinamento centrale delle operazioni e gestione manual
 
 ### Configurazione (Base +)
 * Configurazione di stati pianificati e corrispondenti azioni
-* Configurazione di ruoli, privilegi e regole di accesso per tipologie di utenti
 * Granularita' del calendario
 
 ### Mobile (Base +)
@@ -25,7 +24,6 @@ Ideale per squadre con coordinamento centrale delle operazioni e gestione manual
 
 ### Dashboard in Tempo Reale
 * Visualizzazione istantanea delle operazioni e pianificazioni
-* Amministrazione degli stati dalla sede centrale
 
 
 
@@ -35,12 +33,13 @@ Ideale per processi collaborativi che oltre al monitoraggio istantaneo in tempo 
 ### Configurazione (Intermedio +)
 * Configurazione di stati predefiniti (turni complessi) e corrispondenti azioni
 * Riconfigurazione periodica degli stati predefiniti (turni), e.g. annuale
+* Configurazione di ruoli, privilegi e regole di accesso per tipologie di utenti
 
 ### Mobile (Intermedio +)
 * Amministrazione dello stato e del calendario di tutti gli utenti
 
 ### Dashboard in Tempo Reale (Intermedio +)
-* Come pacchetto Intermedio
+* Amministrazione degli stati dalla sede centrale
 
 ### Dashboard Analitica
 * Visualizzazione degli stati del calendario nel tempo
