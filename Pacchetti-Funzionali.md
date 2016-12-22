@@ -12,7 +12,7 @@ Ideale per risorse distribuite senza controllo centrale. L'applicazione Mobile p
 
 
 # Pacchetto Intermedio - €20/mese
-Ideale per squadre con coordinamento centrale delle operazioni e gestione manuale dei turni. Il Calendario permette di programmare la collaborazione di squadra agendo sugli stati pianificati, mentre la Dashboard in Tempo Reale fornisce una visione globale istantanea dell'operativita' della squadra.
+Ideale per squadre con limitato coordinamento centrale delle operazioni e gestione manuale dei turni. Il Calendario permette di programmare la collaborazione di squadra agendo sugli stati pianificati, mentre la Dashboard in Tempo Reale fornisce una visione globale istantanea dell'operativita' della squadra.
 
 ### Configurazione (Base +)
 * Configurazione di stati pianificati e corrispondenti azioni
@@ -28,7 +28,7 @@ Ideale per squadre con coordinamento centrale delle operazioni e gestione manual
 
 
 # Pacchetto Avanzato - €40/mese
-Ideale per processi collaborativi che oltre al monitoraggio istantaneo in tempo reale richiedono l'analisi della pianificazione e operativita' passata o futura. Turni complessi sono predefiniti nel sistema per il medio-lungo termine. La Dashboard Analitica permette di visualizzare gli stati predefiniti e pianificati nel tempo.
+Ideale per processi collaborativi che oltre al monitoraggio istantaneo e al coordinamento centrale in tempo reale richiedono l'analisi della pianificazione e operativita' passata o futura. Turni complessi sono predefiniti nel sistema per il medio-lungo termine. La Dashboard Analitica permette di visualizzare gli stati predefiniti e pianificati nel tempo.
 
 ### Configurazione (Intermedio +)
 * Configurazione di stati predefiniti (turni complessi) e corrispondenti azioni
