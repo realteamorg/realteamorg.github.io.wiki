@@ -14,7 +14,7 @@ La Dashboard Analitica e' stata migliorata con funzioni per analizzare la dispon
 <a href="https://realteamorg.github.io/screen/analitica.mese.png">
   <img src="https://realteamorg.github.io/screen/analitica.mese.png" align="center" width="220" title="Mese" >
 </a>
-<br>Clicca l'immagine per ingrandire
+<br>Clicca un'immagine per ingrandire
 </div>
 
 ### 2. Supporto di applicazioni multiple
@@ -25,12 +25,12 @@ Con le applicazioni multiple un cliente puo' gestire processi collaborativi di v
   <img src="https://realteamorg.github.io/screen/mezzi.processo.png" 
    align="center" width="200" title="Applicazione Mezzi">
 </a>
-&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/screen/letti.gestione.png">
   <img src="https://realteamorg.github.io/screen/letti.gestione.png" 
     align="center" width="200" title="Applicazione Degenze" >
 </a>
-<br>Clicca l'immagine per ingrandire
+<br>Clicca un'immagine per ingrandire
 </div>
 
 ### 3. Funzioni amministrative
