@@ -3,8 +3,16 @@
 La Dashboard Analitica e' stata migliorata con funzioni per analizzare la disponibilita' a medio e lungo termine. L'utente sceglie il periodo di analisi, cioe' Istante, Giorno, Settimana o Mese, e la Dashboard adatta la visualizzazione della disponibilita' pianificata nel calendario al periodo scelto. Questo tipo di analisi e reportistica e' molto diffuso in vari tipi di processi collaborativi.
 
 <div align="center">
+<a href="https://realteamorg.github.io/screen/analitica.giorno.png">
+  <img src="https://realteamorg.github.io/screen/analitica.giorno.png" align="center" width="200" title="Giorno">
+</a>
+&nbsp;
+<a href="https://realteamorg.github.io/screen/analitica.settimana.png">
+  <img src="https://realteamorg.github.io/screen/analitica.settimana.png" align="center" width="200" title="Settimana" >
+</a>
+&nbsp; 
 <a href="https://realteamorg.github.io/screen/analitica.mese.png">
-  <img src="https://realteamorg.github.io/screen/analitica.mese.png" align="center" width="400" >
+  <img src="https://realteamorg.github.io/screen/analitica.mese.png" align="center" width="220" title="Mese" >
 </a>
 <br>Clicca l'immagine per ingrandire
 </div>
