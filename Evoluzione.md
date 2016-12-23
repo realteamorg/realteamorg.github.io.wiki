@@ -2,9 +2,12 @@
 ### 1. Analisi della disponibilita'
 La Dashboard Analitica e' stata migliorata con funzioni per analizzare la disponibilita' a medio e lungo termine. L'utente sceglie il periodo di analisi, cioe' Istante, Giorno, Settimana o Mese, e la Dashboard adatta la visualizzazione della disponibilita' pianificata nel calendario al periodo scelto. Questo tipo di analisi e reportistica e' molto diffuso in vari tipi di processi collaborativi.
 
+<div align="center">
 <a href="https://realteamorg.github.io/screen/analitica.mese.png">
-  <img src="https://realteamorg.github.io/screen/analitica.mese.png" align="left" width="400" >
+  <img src="https://realteamorg.github.io/screen/analitica.mese.png" align="center" width="400" >
 </a>
+<br>Clicca l'immagine per ingrandire
+</div>
 
 ### 2. Supporto di applicazioni multiple
 Con le applicazioni multiple un cliente puo' gestire processi collaborativi di varie tipologie. Per esempio, una squadra di vigili del fuoco implementa la gestione degli interventi e dei turni come applicazione primaria e la gestione dei mezzi come applicazione secondaria. Un vigile passa dalla gestione del proprio stato alla gestione dello stato dei mezzi con un semplice click. In un altro esempio, un reparto di ospedale gestisce non solo i turni (guardie) e la disponibilita' del personale ma anche lo stato delle degenze (letti e pazienti). Processi collaborativi diversi vengono gestiti e integrati utilizzando lo stesso paradigma operativo a vantaggio degli utenti la cui esperienza e' semplificata. 
