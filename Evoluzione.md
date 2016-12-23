@@ -23,12 +23,12 @@ Con le applicazioni multiple un cliente puo' gestire processi collaborativi di v
 <div align="center">
 <a href="https://realteamorg.github.io/screen/mezzi.processo.png">
   <img src="https://realteamorg.github.io/screen/mezzi.processo.png" 
-   align="center" width="200" title="Applicazione Mezzi">
+   align="center" width="300" title="Applicazione Mezzi">
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/screen/letti.gestione.png">
   <img src="https://realteamorg.github.io/screen/letti.gestione.png" 
-    align="center" width="200" title="Applicazione Degenze" >
+    align="center" width="300" title="Applicazione Degenze" >
 </a>
 <br>Clicca un'immagine per ingrandire
 </div>
