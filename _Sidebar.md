@@ -1,6 +1,7 @@
 ## RealTeam 1.4
 In via di sviluppo:
 * Vista analitica delle partenze / equipaggi (gruppi per stato)
+* Tooltip nei titoli delle viste analitiche mostrano data e ora
 * Funzione analitica nella Mobile app
-* Notifica via SMS manuale o automatica in base a cambiamenti di stato
+* Allerta SMS e email per gruppi come Prima Partenza, Supporto, etc...
 * Riconnessione automatica della Dashboard in caso di problemi di rete o server
