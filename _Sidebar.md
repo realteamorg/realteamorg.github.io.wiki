@@ -5,3 +5,4 @@ In via di sviluppo:
 * Funzione analitica nella Mobile app
 * Allerta SMS e email per gruppi come Prima Partenza, Supporto, etc...
 * Riconnessione automatica della Dashboard in caso di problemi di rete o server
+* Suggerimento utente in base allo stato visualizzato in Mobile
