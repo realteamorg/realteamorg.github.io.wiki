@@ -4,6 +4,17 @@ Una nuova funzione della Dashboard Analitica permette di selezionare la vista de
 
 La nuova funzione **Analitica della Mobile** permette di vedere la disponibilita' di tutte le risorse dallo smartphone e quindi di pianificare la propria disponibilita' in modo piu' preciso senza dover ricorrere alla Dashboard Analitica per PC. Rispetto alla Dashboard Analitica, la funzionalita' e' molto semplificata e adattata all'uso da smartphone, come mostrato nella figura.
 
+<div align="center">
+<a href="https://realteamorg.github.io/screen/analitica.partenze.png">
+  <img src="https://realteamorg.github.io/screen/analitica.partenze.png" align="center" width="200" title="Vista  Partenze">
+</a>
+&nbsp;
+<a href="https://realteamorg.github.io/screen/analitica.mobile.png">
+  <img src="https://realteamorg.github.io/screen/analitica.mobile.png" align="center" width="200" title="Analitica Mobile" >
+</a>
+<br>Clicca un'immagine per ingrandire
+</div>
+
 ### 2. Allerta SMS e email intelligenti
 ### 3. Altre novita' funzionali
 * Riconnessione automatica della Dashboard in caso di problemi di rete o server
