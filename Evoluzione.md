@@ -8,9 +8,9 @@ La nuova funzione **Analitica della Mobile** permette di vedere la disponibilita
 <a href="https://realteamorg.github.io/screen/analitica.partenze.png">
   <img src="https://realteamorg.github.io/screen/analitica.partenze.png" align="center" width="200" title="Vista  Partenze">
 </a>
-&nbsp;
+&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/screen/analitica.mobile.png">
-  <img src="https://realteamorg.github.io/screen/analitica.mobile.png" align="center" width="200" title="Analitica Mobile" >
+  <img src="https://realteamorg.github.io/screen/analitica.mobile.png" align="center" width="54" title="Analitica Mobile" >
 </a>
 <br>Clicca un'immagine per ingrandire
 </div>
