@@ -1,3 +1,15 @@
+# RealTeam 1.4 - Febbraio 2017
+### 1. Analisi della disponibilita'
+Una nuova funzione della Dashboard Analitica permette di selezionare la vista desiderata. Oltre alla vista per oggetti introdotta in RealTeam 1.3, la **vista per stati** mostra le risorse raggruppate per stato nel periodo scelto, giorno, settimana o mese. I gruppi di risorse cambiano dinamicamente nel tempo. Per esempio, si vede come gli equipaggi necessari per rispondere alle chiamate di intervento si formano, quali ruoli sono coperti e quali ancora mancano nella pianificazione della partenza. La figura mostra un esempio di Dashboard delle partenze.
+
+La nuova funzione **Analitica della Mobile** permette di vedere la disponibilita' di tutte le risorse dallo smartphone e quindi di pianificare la propria disponibilita' in modo piu' preciso senza dover ricorrere alla Dashboard Analitica per PC. Rispetto alla Dashboard Analitica, la funzionalita' e' molto semplificata e adattata all'uso da smartphone, come mostrato nella figura.
+
+### 2. Allerta SMS e email intelligenti
+### 3. Altre novita' funzionali
+* Riconnessione automatica della Dashboard in caso di problemi di rete o server
+* Suggerimento utente in base allo stato visualizzato in Mobile
+* Tooltip nei titoli delle viste analitiche con data e ora
+
 # RealTeam 1.3 - Dicembre 2016
 ### 1. Analisi della disponibilita'
 La Dashboard Analitica e' stata migliorata con funzioni per analizzare la disponibilita' a medio e lungo termine. L'utente sceglie il periodo di analisi, cioe' Istante, Giorno, Settimana o Mese, e la Dashboard adatta la visualizzazione della disponibilita' pianificata nel calendario al periodo scelto. Questo tipo di analisi e reportistica e' molto diffuso in vari tipi di processi collaborativi.
