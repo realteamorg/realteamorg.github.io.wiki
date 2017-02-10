@@ -6,11 +6,11 @@ La nuova funzione **Analitica Mobile** permette di vedere la disponibilita' di t
 
 <div align="center">
 <a href="https://realteamorg.github.io/screen/analitica.partenze.png">
-  <img src="https://realteamorg.github.io/screen/analitica.partenze.png" align="center" width="200" title="Vista  Partenze">
+  <img src="https://realteamorg.github.io/screen/analitica.partenze.png" align="center" width="350" title="Vista  Partenze">
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/screen/analitica.mobile.png">
-  <img src="https://realteamorg.github.io/screen/analitica.mobile.png" align="center" width="54" title="Analitica Mobile" >
+  <img src="https://realteamorg.github.io/screen/analitica.mobile.png" align="center" width="100" title="Analitica Mobile" >
 </a>
 <br>Clicca un'immagine per ingrandire
 </div>
