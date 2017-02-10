@@ -2,7 +2,7 @@
 ### 1. Analisi della disponibilita'
 Una nuova funzione della Dashboard Analitica permette di selezionare la vista desiderata. Oltre alla vista per oggetti introdotta in RealTeam 1.3, la **vista per stati** mostra le risorse raggruppate per stato nel periodo scelto, giorno, settimana o mese. I gruppi di risorse cambiano dinamicamente nel tempo. Per esempio, si vede come gli equipaggi necessari per rispondere alle chiamate di intervento si formano, quali ruoli sono coperti e quali ancora mancano nella pianificazione della partenza. La figura mostra un esempio dove si vedono le partenze programmate per Martedi, Giovedi e Venerdi... la partenza di Martedi e' completa mentre alcuni ruoli sono ancora scoperti per Giovedi e Venerdi.
 
-La nuova funzione **Analitica della Mobile** permette di vedere la disponibilita' di tutte le risorse dallo smartphone e quindi di pianificare la propria disponibilita' in modo piu' preciso senza dover ricorrere alla Dashboard Analitica per PC. Rispetto alla Dashboard Analitica, la funzionalita' e' molto semplificata e adattata all'uso da smartphone, come mostrato nella figura.
+La nuova funzione **Analitica Mobile** permette di vedere la disponibilita' di tutte le risorse dallo smartphone e quindi di pianificare la propria disponibilita' in modo piu' preciso senza dover ricorrere alla Dashboard Analitica per PC. Rispetto alla Analitica PC, la funzionalita' e' molto semplificata e adattata all'uso da smartphone, come mostrato nella figura.
 
 <div align="center">
 <a href="https://realteamorg.github.io/screen/analitica.partenze.png">
@@ -15,7 +15,20 @@ La nuova funzione **Analitica della Mobile** permette di vedere la disponibilita
 <br>Clicca un'immagine per ingrandire
 </div>
 
-### 2. Allerta SMS e email intelligenti
+### 2. Allerta intelligenti
+Un allerta intelligente si adatta alle esigenze di varie tipologie di squadre e utenti. RealTeam 1.4 invia SMS e email a gruppi di utenti in base al loro stato. Inoltre, ogni utente sceglie il metodo preferito di notifica. Nell'esempio reale di squadra d'intervento mostrato in figura, la Dashboard per PC mostra un'allerta di Prima Partenza e di Seconda Partenza. L'allerta Prima Partenza invia SMS ai vigili di prima partenza, prima partenza pianificata e presenti. L'allerta Seconda Partenza invia SMS ai vigili di seconda partenza, supporto pianificato e disponibili. Tutti gli altri vigili non sono allertati. RealTeam 1.4 permette di configurare molte strategie di allertamento a seconda delle necessita' della squadra.
+
+<div align="center">
+<a href="https://realteamorg.github.io/screen/allerta.iphone.jpg">
+  <img src="https://realteamorg.github.io/screen/allerta.iphone.jpg" align="center" width="150" title="Allerta iphone">
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/screen/allerta.iphone.jpg">
+  <img src="https://realteamorg.github.io/screen/allerta.iphone.jpg" align="center" width="150" title="Allerta iphone">
+</a>
+<br>Clicca un'immagine per ingrandire
+</div>
+
 ### 3. Altre novita' funzionali
 * Riconnessione automatica della Dashboard in caso di problemi di rete o server
 * Suggerimento utente in base allo stato visualizzato in Mobile
