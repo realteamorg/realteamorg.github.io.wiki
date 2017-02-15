@@ -16,7 +16,7 @@ La nuova funzione **Analitica Mobile** permette di vedere la disponibilita' di t
 </div>
 
 ### 2. Allerta intelligenti
-Un allerta intelligente si adatta alle esigenze di varie tipologie di squadre e utenti. RealTeam 1.4 invia SMS e email a gruppi di utenti in base al loro stato. Inoltre, ogni utente sceglie il metodo preferito di notifica. Nell'esempio reale di squadra d'intervento mostrato in figura, la Dashboard per PC mostra un'allerta di Prima Partenza e di Seconda Partenza. L'allerta Prima Partenza invia SMS ai vigili di prima partenza, prima partenza pianificata e presenti. L'allerta Seconda Partenza invia SMS ai vigili di seconda partenza, supporto pianificato e disponibili. Tutti gli altri vigili non sono allertati. RealTeam 1.4 permette di configurare molte strategie di allertamento a seconda delle necessita' della squadra.
+Un allerta intelligente si adatta alle esigenze di varie tipologie di squadre e utenti. RealTeam 1.4 invia SMS e email a gruppi di utenti in base al loro stato. Inoltre, ogni utente sceglie il metodo preferito di notifica. Nell'esempio reale di squadra d'intervento mostrato in figura, la Dashboard per PC mostra un'allerta di Prima Squadra e di Seconda Squadra. L'allerta Prima Squadra invia SMS ai vigili in prima squadra e presenti. L'allerta Seconda Squadra invia SMS ai vigili in seconda squadra e disponibili. Tutti gli altri vigili non sono allertati. RealTeam 1.4 permette di configurare molte strategie di allertamento a seconda delle necessita' della squadra.
 
 <div align="center">
 <a href="https://realteamorg.github.io/screen/allerta.dashboard.png">
