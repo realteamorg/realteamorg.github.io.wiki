@@ -1,3 +1,0 @@
-## RealTeam 1.5
-In via di sviluppo:
-* ...
