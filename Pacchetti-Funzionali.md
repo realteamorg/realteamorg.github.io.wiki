@@ -1,4 +1,4 @@
-# Pacchetto Base - €10/mese
+# Pacchetto Base
 Ideale per risorse distribuite senza controllo centrale. L'applicazione Mobile permette di collaborare da smartphone agendo sugli stati operativi. Attivazione in poche ore e massima facilita' d'uso.
 
 ### Configurazione
@@ -11,7 +11,7 @@ Ideale per risorse distribuite senza controllo centrale. L'applicazione Mobile p
 
 
 
-# Pacchetto Intermedio - €20/mese
+# Pacchetto Intermedio
 Ideale per squadre con limitato coordinamento centrale delle operazioni e gestione manuale dei turni. Il Calendario permette di programmare la collaborazione di squadra agendo sugli stati pianificati, mentre la Dashboard in Tempo Reale fornisce una visione globale istantanea dell'operativita' della squadra.
 
 ### Configurazione (Base +)
@@ -27,7 +27,7 @@ Ideale per squadre con limitato coordinamento centrale delle operazioni e gestio
 
 
 
-# Pacchetto Avanzato - €40/mese
+# Pacchetto Avanzato
 Ideale per processi collaborativi che oltre al monitoraggio istantaneo e al coordinamento centrale in tempo reale richiedono l'analisi della pianificazione e operativita' passata o futura. Turni complessi sono predefiniti nel sistema per il medio-lungo termine. La Dashboard Analitica permette di visualizzare gli stati predefiniti e pianificati nel tempo. La Dashboard in Tempo Reale permette di agire sullo stato di ogni utente.
 
 ### Configurazione (Intermedio +)
