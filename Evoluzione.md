@@ -32,7 +32,8 @@ Un allerta intelligente si adatta alle esigenze di varie tipologie di squadre e 
 ### 3. Altre novita' funzionali
 * La sostituzione Mobile invia la notifica automatica via SMS agli utenti coinvolti
 * Riconnessione automatica della Dashboard in caso di problemi di rete o server
-* Suggerimento utente in base allo stato visualizzato in Mobile
+* Lo stato Mobile mostra suggerimento utente in base allo stato
+* Lo stato Mobile mostra la nota dal calendario
 * Tooltip nei titoli delle viste analitiche con data e ora
 * Esclusione di stati non desiderati dalle viste analitiche
 
