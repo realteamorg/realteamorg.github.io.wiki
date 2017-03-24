@@ -2,7 +2,7 @@
 <table>
 
 <tr>
-<td>Configurazione</td>
+<td>*Configurazione*</td>
 <td>
 Configurazione del processo di collaboarazione 
 (persone, ruoli, risorse, stati, azioni, turni, etc.)
