@@ -1,4 +1,4 @@
-*bold*
+**bold**
 
 <div class="markdown-body">
 <table>
