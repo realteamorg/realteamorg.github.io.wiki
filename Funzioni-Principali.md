@@ -1,3 +1,14 @@
+<div class="markdown-body">
+<table>
+<tr>
+<td>Configurazione</td>
+<td>Configurazione del processo di collaboarazione 
+(persone, ruoli, risorse, stati, azioni, turni, etc.)
+</td>
+</tr>
+</table>
+</div>
+
 | Funzione | Descrizione |
 | :-------------: | ------------- |
 | Configurazione | Configurazione del processo di collaboarazione (persone, ruoli, risorse, stati, azioni, turni, etc.) |
