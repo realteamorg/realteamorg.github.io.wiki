@@ -2,7 +2,7 @@
 <table>
 
 <tr>
-<td align="center"><strong>Configurazione</strong></td>
+<td align="center"><strong>Configurabilita'</strong></td>
 <td>
 La tipologia, il numero, la terminologia delle entita' coinvolte nel processo collaborativo (persone, ruoli, risorse, stati, azioni, turni, etc.), sono determinati insieme alla squadra durante l’implementazione della soluzione, che quindi si adatta perfettamente alla metodologia di lavoro e ai processi in uso.
 </td>
@@ -18,7 +18,7 @@ La maggior parte delle azioni operative di comunicazione, decisione e pianificaz
 <tr>
 <td align="center"><strong>Coordinamento</strong></td>
 <td>
-Visualizzazione in tempo reale e amministrazione centralizzata
+La Dashboard in tempo reale permette un monitoraggio istantaneo del processo collaborativo e decide lo stato operativo di ogni utente in base alle sue azioni, pianificazioni e turni. Inoltre la Dashboard permette di amministrare e supportare la collaborazione da una sede centrale.
 </td>
 </tr>
 
