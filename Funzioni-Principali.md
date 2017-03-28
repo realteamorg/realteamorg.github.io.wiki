@@ -18,14 +18,14 @@ La maggior parte delle azioni operative di comunicazione, decisione e pianificaz
 <tr>
 <td align="center"><strong>Coordinamento</strong></td>
 <td>
-La Dashboard in tempo reale permette un monitoraggio istantaneo del processo collaborativo e decide lo stato operativo di ogni utente in base alle sue azioni, pianificazioni e turni. Inoltre la Dashboard permette di amministrare e supportare la collaborazione da una sede centrale.
+La Dashboard permette un monitoraggio istantaneo del processo collaborativo e visualizza in tempo reale lo stato operativo di ogni utente in base alle sue azioni, pianificazioni e turni. Inoltre la Dashboard permette di amministrare e supportare la collaborazione da una sede centrale.
 </td>
 </tr>
 
 <tr>
 <td align="center"><strong>Allertamento</strong></td>
 <td>
-Sistema di allertamento automatico intelligente basato su sensori con vari metodi di notifica (SMS, email, etc.)
+La definizione flessibile di strategie di allertamento manuali o automatiche basate su vari sistemi di notifica (sms, email, etc), permette di creare processi di risposta alle chiamate di intervento efficaci e su misura, a seconda delle necessita’ della squadra.
 </td>
 </tr>
 
