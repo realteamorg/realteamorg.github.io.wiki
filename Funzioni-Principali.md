@@ -2,13 +2,6 @@
 <table>
 
 <tr>
-<td align="center"><strong>Configurabilita'</strong></td>
-<td>
-La tipologia, il numero, la terminologia delle entita' coinvolte nel processo collaborativo (persone, ruoli, risorse, stati, azioni, turni, etc.), sono determinati insieme alla squadra durante l’implementazione della soluzione, che quindi si adatta perfettamente alla metodologia di lavoro e ai processi in uso.
-</td>
-</tr>
-
-<tr>
 <td align="center"><strong>Azioni Operative</strong></td>
 <td>
 La maggior parte delle azioni operative di comunicazione, decisione e pianificazione sono effettuate tramite una semplice applicazione da smartphone, che permette di collaborare in qualunque momento e da qualunque posizione geografica.
@@ -40,6 +33,13 @@ La funzione di pianificazione permette di definire i turni di squadra su periodo
 <td align="center"><strong>Analisi</strong></td>
 <td>
 La funzione analitica serve a vedere le pianificazioni del calendario su vari periodi, raggruppate per risorsa (utente) o per stato. La vista per risorsa mostra la disponibilita' di ogni singola risorsa nel tempo, mentre la vista per stato mostra come varia il raggruppamento di risorse nel tempo, come per esempio le partenze.
+</td>
+</tr>
+
+<tr>
+<td align="center"><strong>Configurabilita'</strong></td>
+<td>
+La tipologia, il numero, la terminologia delle entita' coinvolte nel processo collaborativo (persone, ruoli, risorse, stati, azioni, turni, etc.), sono determinati insieme alla squadra durante l’implementazione della soluzione, che quindi si adatta perfettamente alla metodologia di lavoro e ai processi in uso.
 </td>
 </tr>
 
