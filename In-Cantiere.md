@@ -1,0 +1,1 @@
+* integrazione dell'allertamento con la selettiva
