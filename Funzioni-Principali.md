@@ -39,7 +39,7 @@ La funzione di pianificazione permette di definire i turni di squadra su periodo
 <tr>
 <td align="center"><strong>Analisi</strong></td>
 <td>
-La funzione analitica serve a vedere le pianificazioni nel calendario su vari periodi, raggruppate per risorsa (utente) o per stato. La vista per risorsa mostra la disponibilita' di ogni singola risorsa nel tempo, mentre la vista per stato mostra come varia il raggruppamento di risorse nel tempo, come per esempio le partenze.
+La funzione analitica serve a vedere le pianificazioni del calendario su vari periodi, raggruppate per risorsa (utente) o per stato. La vista per risorsa mostra la disponibilita' di ogni singola risorsa nel tempo, mentre la vista per stato mostra come varia il raggruppamento di risorse nel tempo, come per esempio le partenze.
 </td>
 </tr>
 
