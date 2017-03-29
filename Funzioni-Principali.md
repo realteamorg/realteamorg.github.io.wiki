@@ -9,7 +9,7 @@ La tipologia, il numero, la terminologia delle entita' coinvolte nel processo co
 </tr>
 
 <tr>
-<td align="center"><strong>Operativita'</strong></td>
+<td align="center"><strong>Azioni Operative</strong></td>
 <td>
 La maggior parte delle azioni operative di comunicazione, decisione e pianificazione sono effettuate tramite una semplice applicazione da smartphone, che permette di collaborare in qualunque momento e da qualunque posizione geografica.
 </td>
