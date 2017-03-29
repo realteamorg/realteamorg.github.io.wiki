@@ -32,14 +32,14 @@ La definizione flessibile di strategie di allertamento manuali o automatiche bas
 <tr>
 <td align="center"><strong>Pianificazione</strong></td>
 <td>
-Pianificazione e monitoraggio di turni, sostituzioni, assenze, etc.
-Pianificazione di azioni di gruppo in base a ruoli, come partenze formate da caposquadra, autista, operatore, etc.
+La funzione di pianificazione permette di definire i turni di squadra su periodo annuale. Inoltre, ogni utente utilizza il calendario per le pianificazioni personali a breve e medio termine come sostituzioni, ferie, azioni di gruppo in base a ruoli (partenze), etc. che si integrano in modo naturale con l'attivita' operativa.
 </td>
 </tr>
 
 <tr>
 <td align="center"><strong>Analisi</strong></td>
 <td>
+La funzione analitica serve a vedere le pianificazioni nel calendario su vari periodi, raggruppate per risorsa (utente) o per stato. La vista per risorsa mostra la disponibilita' di ogni singola risorsa nel tempo, mentre la vista per stato mostra come varia il raggruppamento di risorse nel tempo, come per esempio le partenze.
 </td>
 </tr>
 
