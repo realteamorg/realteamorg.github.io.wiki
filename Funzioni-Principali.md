@@ -16,7 +16,7 @@ La Dashboard permette un monitoraggio istantaneo del processo collaborativo e vi
 </tr>
 
 <tr>
-<td align="center"><strong>Allertamento</strong></td>
+<td align="center"><strong>Notifica</strong></td>
 <td>
 La definizione flessibile di strategie di allertamento manuali o automatiche basate su vari sistemi di notifica (sms, email, etc), permette di creare processi di risposta alle chiamate di intervento efficaci e su misura, a seconda delle necessita’ della squadra.
 </td>
