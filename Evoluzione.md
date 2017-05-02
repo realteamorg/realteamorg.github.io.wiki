@@ -29,7 +29,7 @@ La mole di dati raccolti da RealTeam durante tutte le attivita' operative e di p
 2. quanto tempo viene speso in intervento?
 3. qual'e il livello di presenza media di risorse in sede?
 
-Le riposte a queste domande (e molte altre) permettono di valutare il rendimento di risorse e squadre e di formulare strategie di **ottimizzazione del processo collaborativo**. La base di dati relazionale RealTeam si puo` utilizzare con strumenti standard di business intelligence per generare dati e reportistica di supporto all'analisi del rendimento, sia mirata al singolo distaccamento che generalizzata a piu' distaccamenti. Seguono due esempi tratti dall’analisi dei dati reali di un cliente RealTeam nei primi mesi del 2017.
+Le riposte a queste domande (e molte altre) permettono di valutare il rendimento di risorse e squadre e di formulare strategie di **ottimizzazione del processo collaborativo**. La base di dati relazionale RealTeam si puo` utilizzare con strumenti standard di business intelligence per generare dati e reportistica di supporto all'analisi del rendimento, sia mirata al singolo distaccamento che generalizzata a piu' distaccamenti. Seguono due esempi tratti dall’analisi dei dati reali di un cliente RealTeam nei primi mesi del 2017: valutazione comparativa della disponibilita' in ore e classifica assoulta della disponibilita' in ore.
 
 <div align="center">
 <a href="https://realteamorg.github.io/screen/analisi.ore.png">
