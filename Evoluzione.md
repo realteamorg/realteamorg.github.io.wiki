@@ -21,6 +21,26 @@ Questa architettura distribuita a server indipendenti e comunicanti permette all
 <br>Clicca un'immagine per ingrandire
 </div>
 
+### 1. Analisi del rendimento
+
+La mole di dati raccolti da RealTeam durante tutte le attivita' operative e di pianificazione puo' essere utilizzata per analizzare molti aspetti del processo collaborativo e trovare risposte a domande quali per esempio:
+
+1. quali risorse sono maggiormente disponibili rispetto ad  altre?
+2. quanto tempo viene speso in intervento?
+3. qual'e il livello di presenza media di risorse in sede?
+
+Le riposte a queste domande (e molte altre) permettono di valutare il rendimento di risorse e squadre e di formulare strategie di **ottimizzazione del processo collaborativo**. La base di dati relazionale RealTeam si puo` utilizzare con strumenti standard di business intelligence per generare dati e reportistica di supporto all'analisi del rendimento, sia mirata al singolo distaccamento che generalizzata a piu' distaccamenti. Seguono due esempi tratti dall’analisi dei dati reali di un cliente RealTeam nei primi mesi del 2017.
+
+<div align="center">
+<a href="https://realteamorg.github.io/screen/analisi.ore.png">
+  <img src="https://realteamorg.github.io/screen/analisi.ore.png" align="center" width="250" title="Valutazione comparativa">
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/screen/analisi.ore.totali.png">
+  <img src="https://realteamorg.github.io/screen/analisi.ore.totali.png" align="center" width="300" title="Classifica assoluta (pareto chart)" >
+</a>
+<br>Clicca un'immagine per ingrandire
+</div>
 
 # RealTeam 1.4 - Febbraio 2017
 
