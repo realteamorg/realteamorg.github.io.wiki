@@ -21,7 +21,7 @@ Questa architettura distribuita a server indipendenti e comunicanti permette all
 <br>Clicca un'immagine per ingrandire
 </div>
 
-### 1. Analisi del rendimento
+### 2. Analisi del rendimento
 
 La mole di dati raccolti da RealTeam durante tutte le attivita' operative e di pianificazione puo' essere utilizzata per analizzare molti aspetti del processo collaborativo e trovare risposte a domande quali per esempio:
 
