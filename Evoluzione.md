@@ -1,5 +1,31 @@
+# RealTeam 1.5 - Aprile 2017
+
+### 1. Livelli di coordinamento
+
+Quando una squadra (e.g. distaccamento di Vigili del Fuoco) utilizza RealTeam puo' decidere di partecipare alla gestione coordinata a livello centrale, in cui le informazioni da varie squadre indipendenti vengono aggregate in una sede operativa centrale (e.g. **Sala Operativa**). In questo modo, gli operatori della sede centrale che coordinano il lavoro di piu' squadre prendono decisioni operative non solo in base alla struttura statica delle squadre e dei ruoli del personale, ma anche sul loro stato e azioni dinamiche comunicate da RealTeam in tempo reale.
+
+Alcune nuove funzioni permettono l'aggregazione e l'**integrazione delle statistiche eterogenee** dei distaccamenti in una unica Dashboard per la sala operativa:
+1. **Normalizzazione del processo collaborativo**: gli stati, ruoli, azioni, etc. usati a livello di squadra sono mappati ad un modello e terminologia comuni usato a livello centrale. 
+2. **Comunicazione tra i server RealTeam**: i server di squadra comunicano le variazioni di stato al server centrale in tempo reale.
+
+Questa architettura distribuita a server indipendenti e comunicanti permette alle squadre di attivarsi in modo incrementale e alla sede centrale di ricevere aggiornamenti sulla disponibilita` delle risorse delle squadre in tempo reale.
+
+<div align="center">
+<a href="https://realteamorg.github.io/screen/salaoperativa.dashboard.caposquadra.png">
+  <img src="https://realteamorg.github.io/screen/salaoperativa.dashboard.caposquadra.png" align="center" width="200" title="Dashboard Sala Operativa">
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/screen/salaoperativa.architettura.png">
+  <img src="https://realteamorg.github.io/screen/salaoperativa.architettura.png" align="center" width="200" title="Architettura distribuita" >
+</a>
+<br>Clicca un'immagine per ingrandire
+</div>
+
+
 # RealTeam 1.4 - Febbraio 2017
+
 ### 1. Analisi della disponibilita'
+
 Una nuova funzione della Dashboard Analitica permette di selezionare la vista desiderata. Oltre alla vista per oggetti introdotta in RealTeam 1.3, la **vista per stati** mostra le risorse raggruppate per stato nel periodo scelto, giorno, settimana o mese. I gruppi di risorse cambiano dinamicamente nel tempo. Per esempio, si vede come gli equipaggi necessari per rispondere alle chiamate di intervento si formano, quali ruoli sono coperti e quali ancora mancano nella pianificazione della partenza. La figura mostra un esempio dove si vedono le partenze programmate sul periodo settimanale per Mercoledi, Giovedi e Venerdi... la partenza di Mercoledi e' completa mentre alcuni ruoli sono ancora scoperti per Giovedi e Venerdi.
 
 La nuova funzione **Analitica Mobile** permette di vedere la disponibilita' di tutte le risorse dallo smartphone e quindi di pianificare la propria disponibilita' in modo piu' preciso senza dover ricorrere alla Dashboard Analitica per PC. Rispetto alla Analitica PC, la funzionalita' e' molto semplificata e adattata all'uso da smartphone, come mostrato nella figura.
