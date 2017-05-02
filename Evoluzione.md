@@ -16,7 +16,7 @@ Questa architettura distribuita a server indipendenti e comunicanti permette all
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/screen/salaoperativa.architettura.png">
-  <img src="https://realteamorg.github.io/screen/salaoperativa.architettura.png" align="center" width="250" title="Architettura distribuita" >
+  <img src="https://realteamorg.github.io/screen/salaoperativa.architettura.png" align="center" width="300" title="Architettura distribuita" >
 </a>
 <br>Clicca un'immagine per ingrandire
 </div>
