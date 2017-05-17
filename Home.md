@@ -12,4 +12,5 @@ Qui trovate informazioni dettagliate sul servizio, esempi di utilizzo, risposte 
 3. [Funzioni Principali](https://github.com/realteamorg/realteamorg.github.io/wiki/Funzioni-Principali)
 4. [Evoluzione](https://github.com/realteamorg/realteamorg.github.io/wiki/Evoluzione)
 5. [Domande frequenti - FAQ](https://github.com/realteamorg/realteamorg.github.io/wiki/Domande-Frequenti---FAQ)
+6. [Notizie](https://github.com/realteamorg/realteamorg.github.io/wiki/Notizie)
 
