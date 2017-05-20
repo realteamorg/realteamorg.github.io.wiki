@@ -10,7 +10,7 @@ La funzione di _Sostituzione_ permette all'utente loggato (**sostituito**) di fa
 
 Una volta completata la sostituzione i calendari dei due utenti mostrano i periodi pianificati di assenza per il **sostituito** e disponibilita' per il **sostituente**. Nel caso la funzione di notifica sia stata configurata un SMS o email sono inviati al **sostituente** per confermare la sostituzione.
 
-### Come posso usare l'azione automatica per accettare la chiamata con un click?
+### Come posso accettare la chiamata con un click?
 * Configurare una nuova icona del browser su smartphone
 * Inserire il link all'applicazione Mobile con il parametro _azione_ come sotto
   * `http://www.realteam.it/<codice cliente>?azione=AccettaChiamata`
