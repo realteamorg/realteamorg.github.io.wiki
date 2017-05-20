@@ -2,13 +2,13 @@
 La funzione di _Sostituzione_ permette all'utente loggato (**sostituito**) di farsi sostituire da un altro utente (**sostituente**), definendo il periodo e lo stato utilizzato dal sostituente. La _Sostituzione_ aggiorna il calendario di entrambi gli utenti con una nota descrittiva.
 
 * Da smartphone aprire il menu (barra nera in alto) e cliccare _Sostituzione_ (se _Sostituzione_ non e' visibile contattare l'amministratore)
-* Scegliere lo stato del **sostituito** (se questa opzione non e' presente vuol dire che e' gia' definito)
-* Scegliere lo stato del **sostituente** (se questa opzione non e' presente vuol dire che e' gia' definito)
+* Scegliere lo stato del **sostituito** (questa opzione e' assente se lo stato e' gia' definito)
+* Scegliere lo stato del **sostituente** (questa opzione e' assente se lo stato e' gia' definito)
 * Scegliere giorno e ora di inizio
 * Scegliere giorno e ora di fine
 * Aggiungi
 
-Una volta completata la sostituzione i calendari dei due utenti mostrano i periodi pianificati di assenza per il **sostituito** e disponibilita' per il **sostituente**. Nel caso la funzione di notifica sia stata configurata un SMS o email sono inviati al **sostituente** per confermare la pianificazione.
+Una volta completata la sostituzione i calendari dei due utenti mostrano i periodi pianificati di assenza per il **sostituito** e disponibilita' per il **sostituente**. Nel caso la funzione di notifica sia stata configurata un SMS o email sono inviati al **sostituente** per confermare la sostituzione.
 
 ### Come posso usare l'azione automatica per accettare la chiamata con un click?
 * Configurare una nuova icona del browser su smartphone
