@@ -8,7 +8,7 @@ Con RealTeam, il comune riduce i costi di supporto della differenziata e miglior
 - richiedete l'accesso nella sezione contatti sul sito [RealTeam](https://realteamorg.github.io/index.html)
 - dal vostro smartphone utilizzate Chrome o Safari e visitate la pagina sotto
   - http://realteam.it/server1/cliente/demo/rifiuti2/
-- inserite il nome utente che vi e' stato fornito da RealTeam e cliccate Accedi
+- inserite il nome utente che vi e' stato fornito da RealTeam e cliccate Accedi (solo la prima volta)
 - la app mostra la raccolta in corso oppure lo stato INATTIVA che indica nessuna raccolta in corso
 - toccando la barra nera in alto potete accedere al calendario delle raccolte
 - potete salvare la pagina come icona sul telefono per facilitare accessi futuri
