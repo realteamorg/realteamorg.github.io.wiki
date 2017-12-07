@@ -4,11 +4,11 @@ Con RealTeam Mobile, i residenti verificano dal proprio smartphone se e' ora di 
 
 Con RealTeam, il comune riduce i costi di supporto della differenziata e migliora il rapporto collaborativo con i cittadini che si sentono attivamente coivolti nelle attivita' della raccolta differenziata.
 
-# Come utilizzare la demo del Comune di Endine Gaiano
-- richiedete l'accesso nella sezione contatti sul sito [RealTeam](https://realteamorg.github.io/index.html)
+# Come utilizzare la app Differenziata del Comune di Endine Gaiano
 - dal vostro smartphone utilizzate Chrome o Safari e visitate la pagina sotto
-  - http://realteam.it/server1/cliente/demo/rifiuti2/
-- inserite il nome utente che vi e' stato fornito da RealTeam e cliccate Accedi
+  - http://realteam.it/acendine/differenziata/
+- seguite **[Registrazione Utente]** per registrare le vostre informazioni
+- sulla pagina di Login inserite le vostre credenziali e cliccate Accedi
 - la app mostra la raccolta in corso oppure lo stato INATTIVA che indica nessuna raccolta in corso
 - toccando la barra nera in alto potete accedere al calendario delle raccolte
 - non usate Esci per mantenere il collegamento ed evitare di accedere ancora
