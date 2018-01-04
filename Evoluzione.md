@@ -6,6 +6,7 @@
 5. restrizione delle azioni dell'utente in base a ruolo
 6. ruoli e privilegi per applicazione
 7. miglioramento generale del sistema di notifica
+8. processo collaborativo di riferimento per vigili del fuoco basato su ruoli e partenze
 
 # RealTeam 1.5 - Aprile 2017
 
