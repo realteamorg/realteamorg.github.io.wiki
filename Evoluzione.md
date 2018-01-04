@@ -1,10 +1,11 @@
 # RealTeam 1.7 - Gennaio 2018
-1. registrazione utenti
-2. notifica automatica per cambiamenti di stato
-3. segnalazioni utente
-4. restrizione delle azioni dell'utente in base a ruolo
-5. ruoli e privilegi per applicazione
-6. miglioramento generale del sistema di notifica
+1. applicazione habitat per amministrazioni comunali
+2. registrazione utenti
+3. notifica automatica per cambiamenti di stato
+4. segnalazioni utente
+5. restrizione delle azioni dell'utente in base a ruolo
+6. ruoli e privilegi per applicazione
+7. miglioramento generale del sistema di notifica
 
 # RealTeam 1.5 - Aprile 2017
 
