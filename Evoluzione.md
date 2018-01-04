@@ -1,3 +1,10 @@
+# RealTeam 1.7 - Gennaio 2018
+1. notifica automatica per cambiamenti di stato
+2. segnalazioni utente
+3. restrizione delle azioni dell'utente in base a ruolo
+4. ruoli e privilegi per applicazione
+5. miglioramento generale del sistema di notifica
+
 # RealTeam 1.5 - Aprile 2017
 
 ### 1. Livelli di coordinamento
