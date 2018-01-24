@@ -17,3 +17,16 @@ Una volta completata la sostituzione i calendari dei due utenti mostrano i perio
 * Salvare la nuova icona su smartphone con un nome appropriato, e.g. _RealTeam Accetta Chiamata_
 * Ora, se l'utente e' in uno stato che permette l'azione _AccettaChiamata_, quando si clicca sulla nuova icona si va direttamente allo stato _In Arrivo_
 * Si puo' continuare ad utilizzare l'applicazione Mobile
+
+### Come si utilizza RealTeam Habitat per il Comune di Endine Gaiano?
+- dal vostro smartphone utilizzate Chrome o Safari e visitate la pagina sotto
+  - http://realteam.it/acendine/differenziata/
+- seguite **[Registrazione Utente]** per registrare le vostre informazioni
+- sulla pagina di Login inserite le vostre credenziali e cliccate Accedi
+- la app mostra la raccolta in corso oppure lo stato INATTIVA che indica nessuna raccolta in corso
+- toccando la barra nera in alto potete accedere al calendario delle raccolte
+- non usate Esci per mantenere il collegamento ed evitare di accedere ancora
+- potete salvare la pagina come icona sul telefono per facilitare accessi futuri
+- riceverete inoltre una notifica via email ogni volta che la differenziata va preparata in strada
+
+Buon utilizzo!
