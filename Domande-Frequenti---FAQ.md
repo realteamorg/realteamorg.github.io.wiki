@@ -28,13 +28,15 @@ Una volta completata la sostituzione i calendari dei due utenti mostrano i perio
 <a name="Endine"></a>
 ### Come si utilizza RealTeam Habitat per il Comune di Endine Gaiano? 
 - dallo smartphone utilizzare Chrome o Safari e visitare la pagina sotto
-  - http://realteam.it/acendine/habitat/
+  - <a href="http://realteam.it/acendine/habitat/" target="blank">http://realteam.it/acendine/habitat</a>
 - seguire **[Registrazione Utente]** per registrare le proprie informazioni
 - sulla pagina di Login inserire le credenziali e cliccare Accedi
-- la app mostra la raccolta in corso oppure lo stato INATTIVA che indica nessuna raccolta in corso
-- toccando la barra nera in alto potete accedere al calendario delle raccolte
+- la app mostra la lista degli eventi del giorno programmati dal comune
+- toccando la barra nera in alto potete accedere al menu di Habitat che include la raccolta differenziata
 - non usate Esci per mantenere il collegamento ed evitare di accedere ancora
 - potete salvare la pagina come icona sul telefono per facilitare accessi futuri
-- riceverete inoltre una notifica via email ogni volta che la differenziata va preparata in strada
+- riceverete inoltre una notifica via email nei seguenti casi:
+  - quando la differenziata va preparata in strada
+  - quando inizia un evento programmato dal comune
 
 Buon utilizzo!
