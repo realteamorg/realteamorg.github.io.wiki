@@ -4,7 +4,7 @@
 
 1.1. I servizi RealTeam vengono distribuiti nei modi ed alle condizioni in cui si trovano alla data della richiesta di attivazione del servizio così come descritti nel seguente documento che il Cliente, dichiara esplicitamente di conoscere ed accettare.
  
-1.1.a. I servizi RealTeam possono essere acquistati secondo le varie offerte predisposte da RealTeam ed alle condizioni previste relativamente a ciascun servizio come descritto nella sezione Modalita` di Acquisto e Pagamento.
+1.1.a. I servizi RealTeam possono essere acquistati secondo le varie offerte predisposte da RealTeam ed alle condizioni previste relativamente a ciascun servizio come descritto nella sezione Modalita' di Acquisto e Pagamento.
 
 1.2. I servizi RealTeam consistono nel porre a disposizione applicazioni software che il Cliente utilizza attraverso internet come servizio (SAAS = software as a service).
 
@@ -20,7 +20,7 @@
 
 1.4. RealTeam fornisce l’assistenza necessaria nei modi ed alle condizioni indicati nella sezione Assistenza.
 
-1.5. RealTeam si appoggia a fornitori esterni di server e Java hosting, trasmissione messaggi SMS e email, e dipende da essi per parametri di servizio quali la disponibilita`, le prestazioni, la correttezza di trasmissione, e la rapidita` di risposta per le richieste di assistenza.
+1.5. RealTeam si appoggia a fornitori esterni di server e Java hosting, trasmissione messaggi SMS e email, e dipende da essi per parametri di servizio quali la disponibilita', le prestazioni, la correttezza di trasmissione, e la rapidita' di risposta per le richieste di assistenza.
 
 ## Art. 2. UTILIZZAZIONE
 
@@ -36,13 +36,13 @@
  
 ## Art. 3. RESPONSABILITA’ 
 
-3.1. Il Cliente prende atto e concorda che RealTeam fornisce il proprio servizio software e l’allacciamento alla rete Internet tramite fornitori hosting e di messaggistica (SMS, email, etc) esterni e declina ogni responsabilita` in caso di malfunzionamento di questi fornitori.
+3.1. Il Cliente prende atto e concorda che RealTeam fornisce il proprio servizio software e l’allacciamento alla rete Internet tramite fornitori hosting e di messaggistica (SMS, email, etc) esterni e declina ogni responsabilita' in caso di malfunzionamento di questi fornitori.
 
 3.1.a. Il Cliente prende atto che l’utilizzo dei servizi forniti da RealTeam in collaborazione con altre infrastrutture è limitato dai confini e dalle norme stabilite dai gestori dei medesimi servizi, nonché dalle legislazioni vigenti nei Paesi che ospitano tali servizi e da quelle internazionali in materia. Il Cliente prende atto ed accetta che sono sempre possibili interruzioni tecniche dei servizi dovute a guasti e malfunzionamenti delle macchine e dei software, siano essi di proprietà di RealTeam o dei suoi fornitori. 
 
 3.1.b. Parimenti RealTeam declina ogni responsabilità per danni ed eventuali disservizi provocati da malfunzionamenti del software, attacchi hackers o provocati da eventuali stop dei servers o da danneggiamento di files presenti sul disco. 
  
-## Art. 4 MODALITA` DI ACQUISTO E PAGAMENTO
+## Art. 4 MODALITA' DI ACQUISTO E PAGAMENTO
 
 Le modalità di acquisto, di attivazione e di erogazione del servizio, la durata, le modalità di rinnovo, il recesso, il prezzo e le modalità di pagamento sono indicate nelle Condizioni di Contratto.
 
@@ -58,15 +58,15 @@ Le modalità di acquisto, di attivazione e di erogazione del servizio, la durata
 
 5.1 Il corrispettivo concordato per l’erogazione dei servizi prescelti comprende interventi di ordinaria assistenza espletata via forum online per la risoluzione di problematiche tecniche di “normale” gestione. 
 
-5.2 Il passaggio a versioni del servizio piu` avanzate (per esempio upgrade da versione 1.2 a 1.3) o lo sviluppo di funzioni dedicate su richiesta del cliente comportano costi aggiuntivi definiti caso per caso.
+5.2 Il passaggio a versioni del servizio piu' avanzate (per esempio upgrade da versione 1.2 a 1.3) o lo sviluppo di funzioni dedicate su richiesta del cliente comportano costi aggiuntivi definiti caso per caso.
 
-5.3 Non ci sono accordi sui tempi di risoluzione dei problemi. RealTeam fara` il possibile per rispondere entro 48 ore.
+5.3 Non ci sono accordi sui tempi di risoluzione dei problemi. RealTeam fara' il possibile per rispondere entro 48 ore.
 
-5.4 La risoluzione di problemi o aggiunta di nuove funzioni puo` richiedere una fase di manutenzione di durata non prevedibile, di solito nell’ordine di ore.
+5.4 La risoluzione di problemi o aggiunta di nuove funzioni puo' richiedere una fase di manutenzione di durata non prevedibile, di solito nell’ordine di ore.
 
 5.4.a Il sistema potrebbe non essere accessibile durante la manutenzione.
 
-5.4.b Il servizio di backup dei dati e` di competenza del fornitore hosting esterno.
+5.4.b Il servizio di backup dei dati e' di competenza del fornitore hosting esterno.
 
 ## Art. 6 RISOLUZIONE 
 
@@ -78,7 +78,7 @@ Le modalità di acquisto, di attivazione e di erogazione del servizio, la durata
 
 7.2 Il Cliente sarà tempestivamente messo al corrente delle suddette variazioni via e-mail e potrà a sua scelta accettarle oppure recedere dal servizio, tenendo indenne RealTeam da ogni responsabilità. 
 
-7.3 I requisiti di disponibilita` e prestazioni del Cliente possono richiedere variazioni dell’architettura tecnica di supporto alle applicazioni e quindi conseguenti variazioni del servizio.
+7.3 I requisiti di disponibilita' e prestazioni del Cliente possono richiedere variazioni dell’architettura tecnica di supporto alle applicazioni e quindi conseguenti variazioni del servizio.
 
 ## Art. 8 PRIVACY 
 
