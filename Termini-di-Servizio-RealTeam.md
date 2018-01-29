@@ -1,5 +1,7 @@
 # TERMINI DI SERVIZIO REALTEAM
 
+Benvenuti a RealTeam e grazie per utilizzare i nostri servizi. L'utilizzo dei nostri servizi implica che siete d'accordo con i termini di servizio descritti sotto. Per favore leggeteli attentamente.
+
 ## ART. 1. SERVIZI OFFERTI E CONDIZIONI 
 
 1.1. I servizi RealTeam vengono distribuiti nei modi ed alle condizioni in cui si trovano alla data della richiesta di attivazione del servizio così come descritti nel seguente documento che il Cliente, dichiara esplicitamente di conoscere ed accettare.
