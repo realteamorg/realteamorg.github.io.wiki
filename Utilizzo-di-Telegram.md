@@ -1,8 +1,14 @@
+RealTeam utilizza Telegram per inviare messaggi in tempo reale a costo zero. Seguono le istruzioni per utenti e amministratori di gruppi per poter ricevere messaggi Telegram da RealTeam. Gli esempi si basano su App Store (Apple iphone) e si applicano anche a Google Play Store (android) e altri sistemi.
+
 [Scaricamento della app](#scaricamento)<br>
 ***
 
 <a name="scaricamento"></a>
 ### Scaricamento della app
+1. Vai su App Store (o Google Play Store)
+2. Cerca Telegram (icona con aereo di carta)
+3. Scarica e installa Telegram
+
 <div align="center">
 <a href="https://realteamorg.github.io/img/telegram/IMG_5726.jpg">
   <img src="https://realteamorg.github.io/img/telegram/IMG_5726.jpg" width="200" align="center" title="App Store">
