@@ -7,7 +7,7 @@ RealTeam utilizza Telegram per inviare messaggi in tempo reale a costo zero. Seg
 ### Scaricamento della app
 1. Vai su App Store (o Google Play Store)
 2. Cerca Telegram Messenger
-3. Scarica e installa Telegram (icona con aereo di carta)
+3. Scarica e installa Telegram (aereo di carta)
 
 <div align="center">
 <a href="https://realteamorg.github.io/img/telegram/IMG_5726.jpg">
