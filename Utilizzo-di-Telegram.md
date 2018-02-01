@@ -5,10 +5,10 @@
 ### Scaricamento della app
 <div align="center">
 <a href="https://realteamorg.github.io/img/telegram/IMG_5726.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5726.jpg" align="center" title="App Store">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5726.jpg" width="200" align="center" title="App Store">
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/img/telegram/IMG_5727.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5727.jpg" align="center" title="Cerca Telegram" >
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5727.jpg" width="200" align="center" title="Cerca Telegram" >
 </a>
 </div>
