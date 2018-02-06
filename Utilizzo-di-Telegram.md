@@ -4,7 +4,8 @@ La procedura di abilitazione richiede 10 minuti.
 
 [1. Scaricamento della app](#scaricamento) <br>
 [2. Registrazione utente](#registrazione) <br>
-[3. Registrazione del gruppo](#botfather) (per gli amministratori) <br>
+[3. Registrazione del bot](#botfather) (per gli amministratori) <br>
+[4. Conversazione col bot](#chat) <br>
 
 
 ***
@@ -66,7 +67,7 @@ La procedura di abilitazione richiede 10 minuti.
 
 ***
 <a name="botfather"></a>
-### 3. Registrazione del gruppo (per gli amministratori)
+### 3. Registrazione del bot (per gli amministratori)
 Questo passaggio viene eseguito solo dall'amministratore del gruppo per permettere agli utenti di ricevere notifiche da RealTeam.
 - Cerca il BotFather (basta scrivere botfather nella barra di ricerca)
 - Seleziona il BotFather @BotFather (uomo con smoking)
@@ -89,43 +90,67 @@ Questo passaggio viene eseguito solo dall'amministratore del gruppo per permette
 <br>
 <ul>
 <li>Crea il bot di gruppo (comando /newbot)
-<li>Nome del gruppo (codice cliente RealTeam, e.g. VdfTreviglio)
-<li>Nome utente (username) del gruppo (codice cliente RealTeam seguito da Bot, e.g. VdfTreviglioBot)
+<li>Nome del bot (codice cliente RealTeam, e.g. VdfTreviglio)
+<li>Nome utente (username) del bot (codice cliente RealTeam seguito da Bot, e.g. VdfTreviglioBot)
 </ul>
 <br>
 
 <div align="center">
 <a href="https://realteamorg.github.io/img/telegram/IMG_5732.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5732.jpg" width="200" align="center" title="Crea bot di gruppo">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5732.jpg" width="200" align="center" title="Crea bot">
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/img/telegram/IMG_5733.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5733.jpg" width="200" align="center" title="Nome del gruppo" >
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5733.jpg" width="200" align="center" title="Nome del bot" >
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/img/telegram/IMG_5734.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5734.jpg" width="200" align="center" title="Utente gruppo" >
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5734.jpg" width="200" align="center" title="Utente bot" >
 </a>
 </div>
 
 <br>
 <ul>
-<li>Conferma della creazione del bot di gruppo
-<li>Salva il codice API di gruppo (il lungo codice che segue HTTP API va inviato a RealTeam via email)
-<li>Verifica creazione del bot di gruppo (inserisci il nome del gruppo nella barra di ricerca)
+<li>Conferma della creazione del bot
+<li>Salva il codice API (il lungo codice che segue HTTP API va inviato a RealTeam via email)
+<li>Verifica creazione del bot (inserisci il nome del bot nella barra di ricerca)
 </ul>
 <br>
 
 <div align="center">
 <a href="https://realteamorg.github.io/img/telegram/IMG_5735.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5735.jpg" width="200" align="center" title="Conferma bot del gruppo">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5735.jpg" width="200" align="center" title="Conferma bot">
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/img/telegram/IMG_5736.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5736.jpg" width="200" align="center" title="Codice API del gruppo" >
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5736.jpg" width="200" align="center" title="Codice API del bot" >
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/img/telegram/IMG_5737.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5737.jpg" width="200" align="center" title="Verifica bot di gruppo" >
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5737.jpg" width="200" align="center" title="Verifica bot" >
+</a>
+</div>
+
+
+
+***
+<a name="chat"></a>
+### 4. Conversazione col bot
+Dopo che l'amministratore ha creato il bot di gruppo ogni utente deve aprire una conversazione con questo bot. Una volta che la conversazione e' aperta RealTeam puo' inviare notifiche agli utenti tramite il bot.
+- Cerca il bot di gruppo (e.g.scrivere il codice cliente RealTeam, VdfTreviglio, nella barra di ricerca)
+- Seleziona e avvia il bot
+- Trova il bot nella lista delle conversazioni
+
+<div align="center">
+<a href="https://realteamorg.github.io/img/telegram/IMG_5737.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5737.jpg" width="200" align="center" title="Cerca bot">
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/img/telegram/IMG_5738.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5738.jpg" width="200" align="center" title="Seleziona a avvia bot" >
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/img/telegram/IMG_5739.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5739.jpg" width="200" align="center" title="Conversazione con bot" >
 </a>
 </div>
