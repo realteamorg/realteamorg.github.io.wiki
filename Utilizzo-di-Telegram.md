@@ -1,5 +1,7 @@
 RealTeam utilizza Telegram, una applicazione per smartphone e PC molto simile a WhatsApp, per inviare messaggi in tempo reale a costo zero. Seguono le istruzioni per utenti e amministratori di gruppi per poter ricevere messaggi Telegram da RealTeam. Le istruzioni si basano su App Store (Apple iphone) ma si applicano anche a Google Play Store (android) e altri sistemi.
 
+La procedura di abilitazione richiede 10 minuti.
+
 [1. Scaricamento della app](#scaricamento) <br>
 [2. Registrazione utente](#registrazione) <br>
 
