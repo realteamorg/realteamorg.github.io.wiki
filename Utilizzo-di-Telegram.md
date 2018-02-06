@@ -91,7 +91,7 @@ Questo passaggio viene eseguito solo dall'amministratore del gruppo per permette
 <li>Crea il bot di gruppo (comando /newbot)
 <li>Nome del gruppo (codice cliente RealTeam, e.g. VdfTreviglio)
 <li>Nome utente (username) del gruppo (codice cliente RealTeam seguito da Bot, e.g. VdfTreviglioBot)
-</li>
+</ul>
 <br>
 
 <div align="center">
@@ -113,7 +113,7 @@ Questo passaggio viene eseguito solo dall'amministratore del gruppo per permette
 <li>Conferma della creazione del bot di gruppo
 <li>Salva il codice API di gruppo (il lungo codice che segue HTTP API va inviato a RealTeam via email)
 <li>Verifica creazione del bot di gruppo (inserisci il nome del gruppo nella barra di ricerca)
-</li>
+</ul>
 <br>
 
 <div align="center">
