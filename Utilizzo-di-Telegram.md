@@ -64,7 +64,7 @@ La procedura di abilitazione richiede 10 minuti.
 
 ***
 <a name="botfather"></a>
-### 1. Registrazione del gruppo
+### 3. Registrazione del gruppo
 1. Cerca il BotFather (basta scrivere botfather nella barra di ricerca)
 2. Seleziona il BotFather @BotFather (uomo con smoking)
 3. Avvia il BotFather
@@ -86,7 +86,7 @@ La procedura di abilitazione richiede 10 minuti.
 <br>
 4. Crea il bot di gruppo (comando /newbot)
 5. Nome del gruppo (codice cliente RealTeam, e.g. VdfTreviglio)
-5. Nome utente (username) del gruppo (codice cliente RealTeam seguito da Bot, e.g. VdfTreviglioBot)
+6. Nome utente (username) del gruppo (codice cliente RealTeam seguito da Bot, e.g. VdfTreviglioBot)
 <br>
 
 <div align="center">
