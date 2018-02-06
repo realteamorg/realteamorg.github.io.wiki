@@ -66,7 +66,7 @@ La procedura di abilitazione richiede 10 minuti.
 
 ***
 <a name="botfather"></a>
-### 3. Registrazione del gruppo
+### 3. Registrazione del gruppo (per gli amministratori)
 Questo passaggio viene eseguito solo dall'amministratore del gruppo per permettere agli utenti di ricevere notifiche da RealTeam.
 - Cerca il BotFather (basta scrivere botfather nella barra di ricerca)
 - Seleziona il BotFather @BotFather (uomo con smoking)
@@ -87,11 +87,11 @@ Questo passaggio viene eseguito solo dall'amministratore del gruppo per permette
 </div>
 
 <br>
-
-- Crea il bot di gruppo (comando /newbot)
-- Nome del gruppo (codice cliente RealTeam, e.g. VdfTreviglio)
-- Nome utente (username) del gruppo (codice cliente RealTeam seguito da Bot, e.g. VdfTreviglioBot)
-
+<ul>
+<li>Crea il bot di gruppo (comando /newbot)
+<li>Nome del gruppo (codice cliente RealTeam, e.g. VdfTreviglio)
+<li>Nome utente (username) del gruppo (codice cliente RealTeam seguito da Bot, e.g. VdfTreviglioBot)
+</li>
 <br>
 
 <div align="center">
@@ -105,5 +105,27 @@ Questo passaggio viene eseguito solo dall'amministratore del gruppo per permette
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/img/telegram/IMG_5734.jpg">
   <img src="https://realteamorg.github.io/img/telegram/IMG_5734.jpg" width="200" align="center" title="Utente gruppo" >
+</a>
+</div>
+
+<br>
+<ul>
+<li>Conferma della creazione del bot di gruppo
+<li>Salva il codice API di gruppo (il lungo codice che segue HTTP API va inviato a RealTeam via email)
+<li>Verifica creazione del bot di gruppo (inserisci il nome del gruppo nella barra di ricerca)
+</li>
+<br>
+
+<div align="center">
+<a href="https://realteamorg.github.io/img/telegram/IMG_5735.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5735.jpg" width="200" align="center" title="Conferma bot del gruppo">
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/img/telegram/IMG_5736.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5736.jpg" width="200" align="center" title="Codice API del gruppo" >
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/img/telegram/IMG_5737.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5737.jpg" width="200" align="center" title="Verifica bot di gruppo" >
 </a>
 </div>
