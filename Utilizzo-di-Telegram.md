@@ -45,6 +45,8 @@ RealTeam utilizza Telegram per inviare messaggi in tempo reale a costo zero. Seg
 </a>
 </div>
 
+<br><br>
+
 <div align="center">
 <a href="https://realteamorg.github.io/img/telegram/IMG_5743.jpg">
   <img src="https://realteamorg.github.io/img/telegram/IMG_5743.jpg" width="200" align="center" title="Accetta notifiche" >
