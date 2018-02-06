@@ -47,8 +47,10 @@ La procedura di abilitazione richiede 10 minuti.
 </div>
 
 <br>
-- Accetta (OK) ricezione di notifiche
-- Accetta (OK) uso dei contatti
+<ul>
+<li>Accetta (OK) ricezione di notifiche
+<li>Accetta (OK) uso dei contatti
+</ul>
 <br>
 
 <div align="center">
@@ -65,6 +67,7 @@ La procedura di abilitazione richiede 10 minuti.
 ***
 <a name="botfather"></a>
 ### 3. Registrazione del gruppo
+Questo passaggio viene eseguito solo dall'amministratore del gruppo per permettere agli utenti di ricevere notifiche da RealTeam.
 - Cerca il BotFather (basta scrivere botfather nella barra di ricerca)
 - Seleziona il BotFather @BotFather (uomo con smoking)
 - Avvia il BotFather
