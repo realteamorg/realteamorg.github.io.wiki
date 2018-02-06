@@ -35,8 +35,6 @@ La procedura di abilitazione richiede 10 minuti.
 ### 2. Registrazione utente
 1. Apri Telegram e clicca Start Messaging
 2. Conferma numero di telefono cellulare
-3. Accetta (OK) ricezione di notifiche
-4. Accetta (OK) uso dei contatti
 
 <div align="center">
 <a href="https://realteamorg.github.io/img/telegram/IMG_5741.jpg">
@@ -48,7 +46,10 @@ La procedura di abilitazione richiede 10 minuti.
 </a>
 </div>
 
-<br><br>
+<br>
+3. Accetta (OK) ricezione di notifiche
+4. Accetta (OK) uso dei contatti
+<br>
 
 <div align="center">
 <a href="https://realteamorg.github.io/img/telegram/IMG_5743.jpg">
@@ -79,5 +80,25 @@ La procedura di abilitazione richiede 10 minuti.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/img/telegram/IMG_5731.jpg">
   <img src="https://realteamorg.github.io/img/telegram/IMG_5731.jpg" width="200" align="center" title="Avvia BotFather" >
+</a>
+</div>
+
+<br>
+4. Crea il bot di gruppo (comando /newbot)
+5. Nome del gruppo (codice cliente RealTeam, e.g. VdfTreviglio)
+5. Nome utente (username) del gruppo (codice cliente RealTeam seguito da Bot, e.g. VdfTreviglioBot)
+<br>
+
+<div align="center">
+<a href="https://realteamorg.github.io/img/telegram/IMG_5732.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5732.jpg" width="200" align="center" title="Crea bot di gruppo">
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/img/telegram/IMG_5733.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5733.jpg" width="200" align="center" title="Nome del gruppo" >
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/img/telegram/IMG_5734.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5734.jpg" width="200" align="center" title="Utente gruppo" >
 </a>
 </div>
