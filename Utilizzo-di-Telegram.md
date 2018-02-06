@@ -10,9 +10,9 @@ La procedura di abilitazione richiede 10 minuti.
 ***
 <a name="scaricamento"></a>
 ### 1. Scaricamento della app
-1. Vai su App Store (o Google Play Store)
-2. Cerca Telegram Messenger
-3. Scarica e installa Telegram (aereo di carta)
+- Vai su App Store (o Google Play Store)
+- Cerca Telegram Messenger
+- Scarica e installa Telegram (aereo di carta)
 
 <div align="center">
 <a href="https://realteamorg.github.io/img/telegram/IMG_5726.jpg">
@@ -33,8 +33,8 @@ La procedura di abilitazione richiede 10 minuti.
 ***
 <a name="registrazione"></a>
 ### 2. Registrazione utente
-1. Apri Telegram e clicca Start Messaging
-2. Conferma numero di telefono cellulare
+- Apri Telegram e clicca Start Messaging
+- Conferma numero di telefono cellulare
 
 <div align="center">
 <a href="https://realteamorg.github.io/img/telegram/IMG_5741.jpg">
@@ -47,8 +47,8 @@ La procedura di abilitazione richiede 10 minuti.
 </div>
 
 <br>
-3. Accetta (OK) ricezione di notifiche
-4. Accetta (OK) uso dei contatti
+- Accetta (OK) ricezione di notifiche
+- Accetta (OK) uso dei contatti
 <br>
 
 <div align="center">
@@ -65,9 +65,9 @@ La procedura di abilitazione richiede 10 minuti.
 ***
 <a name="botfather"></a>
 ### 3. Registrazione del gruppo
-1. Cerca il BotFather (basta scrivere botfather nella barra di ricerca)
-2. Seleziona il BotFather @BotFather (uomo con smoking)
-3. Avvia il BotFather
+- Cerca il BotFather (basta scrivere botfather nella barra di ricerca)
+- Seleziona il BotFather @BotFather (uomo con smoking)
+- Avvia il BotFather
 
 <div align="center">
 <a href="https://realteamorg.github.io/img/telegram/IMG_5729.jpg">
@@ -84,9 +84,11 @@ La procedura di abilitazione richiede 10 minuti.
 </div>
 
 <br>
-4. Crea il bot di gruppo (comando /newbot)
-5. Nome del gruppo (codice cliente RealTeam, e.g. VdfTreviglio)
-6. Nome utente (username) del gruppo (codice cliente RealTeam seguito da Bot, e.g. VdfTreviglioBot)
+
+- Crea il bot di gruppo (comando /newbot)
+- Nome del gruppo (codice cliente RealTeam, e.g. VdfTreviglio)
+- Nome utente (username) del gruppo (codice cliente RealTeam seguito da Bot, e.g. VdfTreviglioBot)
+
 <br>
 
 <div align="center">
