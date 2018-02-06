@@ -4,6 +4,7 @@ La procedura di abilitazione richiede 10 minuti.
 
 [1. Scaricamento della app](#scaricamento) <br>
 [2. Registrazione utente](#registrazione) <br>
+[3. Registrazione del gruppo](#botfather) (per gli amministratori) <br>
 
 
 ***
@@ -56,5 +57,27 @@ La procedura di abilitazione richiede 10 minuti.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/img/telegram/IMG_5744.jpg">
   <img src="https://realteamorg.github.io/img/telegram/IMG_5744.jpg" width="200" align="center" title="Accetta contatti" >
+</a>
+</div>
+
+
+***
+<a name="botfather"></a>
+### 1. Registrazione del gruppo
+1. Cerca il BotFather (basta scrivere botfather nella barra di ricerca)
+2. Seleziona il BotFather @BotFather (uomo con smoking)
+3. Avvia il BotFather
+
+<div align="center">
+<a href="https://realteamorg.github.io/img/telegram/IMG_5729.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5729.jpg" width="200" align="center" title="Cerca BotFather">
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/img/telegram/IMG_5730.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5730.jpg" width="200" align="center" title="Seleziona BotFather" >
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/img/telegram/IMG_5731.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5731.jpg" width="200" align="center" title="Avvia BotFather" >
 </a>
 </div>
