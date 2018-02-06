@@ -150,7 +150,7 @@ Dopo che l'amministratore ha creato il bot di gruppo ogni utente deve aprire una
   <img src="https://realteamorg.github.io/img/telegram/IMG_5738.jpg" width="200" align="center" title="Seleziona a avvia bot" >
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://realteamorg.github.io/img/telegram/IMG_5739.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5739.jpg" width="200" align="center" title="Conversazione con bot" >
+<a href="https://realteamorg.github.io/img/telegram/IMG_5740.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5740.jpg" width="200" align="center" title="Conversazione con bot" >
 </a>
 </div>
