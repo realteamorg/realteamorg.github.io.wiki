@@ -37,18 +37,20 @@ RealTeam utilizza Telegram per inviare messaggi in tempo reale a costo zero. Seg
 
 <div align="center">
 <a href="https://realteamorg.github.io/img/telegram/IMG_5741.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5741.jpg" width="150" align="center" title="Apri Telegram">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5741.jpg" width="200" align="center" title="Apri Telegram">
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/img/telegram/IMG_5742.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5742.jpg" width="150" align="center" title="Conferma telefono" >
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5742.jpg" width="200" align="center" title="Conferma telefono" >
 </a>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</div>
+
+<div align="center">
 <a href="https://realteamorg.github.io/img/telegram/IMG_5743.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5743.jpg" width="150" align="center" title="Accetta notifiche" >
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5743.jpg" width="200" align="center" title="Accetta notifiche" >
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://realteamorg.github.io/img/telegram/IMG_5744.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5744.jpg" width="150" align="center" title="Accetta contatti" >
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5744.jpg" width="200" align="center" title="Accetta contatti" >
 </a>
 </div>
