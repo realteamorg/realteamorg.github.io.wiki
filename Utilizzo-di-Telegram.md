@@ -30,20 +30,25 @@ RealTeam utilizza Telegram per inviare messaggi in tempo reale a costo zero. Seg
 ***
 <a name="registrazione"></a>
 ### Registrazione utente
-1. Apri Telegram
-2. 
-3. 
+1. Apri Telegram e clicca Start Messaging
+2. Conferma numero di telefono cellulare
+3. Accetta (OK) ricezione di notifiche
+4. Accetta (OK) uso dei contatti
 
 <div align="center">
 <a href="https://realteamorg.github.io/img/telegram/IMG_5741.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5741.jpg" width="200" align="center" title="App Store">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5741.jpg" width="200" align="center" title="Apri Telegram">
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://realteamorg.github.io/img/telegram/IMG_5727.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5727.jpg" width="200" align="center" title="Cerca Telegram" >
+<a href="https://realteamorg.github.io/img/telegram/IMG_5742.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5742.jpg" width="200" align="center" title="Conferma telefono" >
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://realteamorg.github.io/img/telegram/IMG_5728.jpg">
-  <img src="https://realteamorg.github.io/img/telegram/IMG_5728.jpg" width="200" align="center" title="Scarica Telegram" >
+<a href="https://realteamorg.github.io/img/telegram/IMG_5743.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5743.jpg" width="200" align="center" title="Accetta notifiche" >
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/img/telegram/IMG_5744.jpg">
+  <img src="https://realteamorg.github.io/img/telegram/IMG_5744.jpg" width="200" align="center" title="Accetta contatti" >
 </a>
 </div>
