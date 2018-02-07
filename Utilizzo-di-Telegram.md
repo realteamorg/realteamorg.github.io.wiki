@@ -112,8 +112,8 @@ Questo passaggio viene eseguito solo dall'amministratore del gruppo per permette
 <br>
 <ul>
 <li>Conferma della creazione del bot
-<li>Salva il codice API che e' il lungo codice che segue HTTP API (va inviato a RealTeam via email)
-<li>Verifica creazione del bot cercando il nome del bot nella barra di ricerca
+<li>Salva il codice API che e' il lungo codice che segue HTTP API (questo codice va consegnato a RealTeam e verra' utilizzato per inviare messaggi agli utenti del gruppo)
+<li>Torna alle Chat e cerca il nome del bot nella barra di ricerca
 </ul>
 <br>
 
