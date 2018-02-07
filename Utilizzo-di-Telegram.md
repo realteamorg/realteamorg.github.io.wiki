@@ -68,7 +68,7 @@ La procedura di abilitazione richiede 10 minuti.
 ***
 <a name="botfather"></a>
 ### 3. Registrazione del bot (per gli amministratori)
-Questo passaggio viene eseguito solo dall'amministratore del gruppo per permettere agli utenti di ricevere notifiche da RealTeam.
+Questo passaggio viene eseguito solo dall'amministratore del gruppo per permettere agli utenti di ricevere notifiche da RealTeam. La procedura consiste nel conversare con il BotFather usando comandi e messaggi.
 - Cerca il BotFather (basta scrivere botfather nella barra di ricerca)
 - Seleziona il BotFather @BotFather (uomo con smoking)
 - Avvia il BotFather
@@ -89,9 +89,9 @@ Questo passaggio viene eseguito solo dall'amministratore del gruppo per permette
 
 <br>
 <ul>
-<li>Crea il bot di gruppo (comando /newbot)
-<li>Nome del bot (codice cliente RealTeam, e.g. VdfTreviglio)
-<li>Nome utente (username) del bot (codice cliente RealTeam seguito da Bot, e.g. VdfTreviglioBot)
+<li>Crea il bot di gruppo con il comando /newbot
+<li>Scrivi il nome del bot usando il codice cliente RealTeam, e.g. VdfTreviglio
+<li>Scrivi il nome utente (username) del bot usando il codice cliente RealTeam seguito da Bot, e.g. VdfTreviglioBot
 </ul>
 <br>
 
@@ -112,8 +112,8 @@ Questo passaggio viene eseguito solo dall'amministratore del gruppo per permette
 <br>
 <ul>
 <li>Conferma della creazione del bot
-<li>Salva il codice API (il lungo codice che segue HTTP API va inviato a RealTeam via email)
-<li>Verifica creazione del bot (inserisci il nome del bot nella barra di ricerca)
+<li>Salva il codice API che e' il lungo codice che segue HTTP API (va inviato a RealTeam via email)
+<li>Verifica creazione del bot cercando il nome del bot nella barra di ricerca
 </ul>
 <br>
 
