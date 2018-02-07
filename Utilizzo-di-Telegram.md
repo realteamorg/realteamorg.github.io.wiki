@@ -154,3 +154,6 @@ Dopo che l'amministratore ha creato il bot di gruppo ogni utente deve aprire una
   <img src="https://realteamorg.github.io/img/telegram/IMG_5740.jpg" width="200" align="center" title="Conversazione con bot" >
 </a>
 </div>
+
+<br><br>
+Congratulazioni! Siete ora abilitati a ricevere messaggi Telegram da RealTeam.
