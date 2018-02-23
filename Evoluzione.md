@@ -1,3 +1,6 @@
+# RealTeam 1.8 - Marzo 2018
+1. integrazione con Telegram per messaggistica in tempo reale
+
 # RealTeam 1.7 - Gennaio 2018
 1. applicazione habitat per amministrazioni comunali
 2. registrazione utenti
