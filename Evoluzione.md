@@ -1,6 +1,6 @@
 # RealTeam 1.8 - Marzo 2018
 1. integrazione con Telegram per messaggistica in tempo reale
-2. registrazione di transizioni nel calendario
+2. registrazione della storia delle transizioni e del tempo speso in ogni stato
 
 # RealTeam 1.7 - Gennaio 2018
 1. applicazione habitat per amministrazioni comunali
