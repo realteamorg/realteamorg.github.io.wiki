@@ -140,8 +140,9 @@ Dopo che l'amministratore ha creato il bot di gruppo ogni utente deve aprire una
 - Cerca il bot di gruppo (e.g.scrivere il codice cliente RealTeam, VdfTreviglio, nella barra di ricerca)
 - Seleziona e avvia il bot
 - Trova il bot nella lista delle conversazioni
-- Invia il comando di registrazione utente al bot come sotto, dove _nomeutente_ e' l'utente che utilizzi per accedere alle applicationi RealTeam:
+- Invia il comando di registrazione utente _/utenterealteam_ al bot come sotto, dove _nomeutente_ e' l'utente che utilizzi per accedere alle applicationi RealTeam:
   - /utenterealteam _nomeutente_
+  - per esempio /utenterealteam Elia
 - Dopo qualche minuto riceverai la conferma della registrazione.
 
 <div align="center">
