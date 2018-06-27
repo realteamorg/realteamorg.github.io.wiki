@@ -1,7 +1,7 @@
 # RealTeam 1.9 - Giugno 2018
 1. restrizione degli stati pianificabili da calendario in base al ruolo utente
 2. visualizzazione di gruppi di oggetti nella dashboard
-3. nuova funzione tabellone per la mobile app
+3. nuova funzione tabellone per la mobile app semplifica le prenotazioni dei turni
 
 # RealTeam 1.8 - Marzo 2018
 1. integrazione con Telegram per messaggistica in tempo reale
