@@ -1,3 +1,6 @@
+## [Differenziare senza errori? Facile con la app RealTeam](https://realteamorg.github.io/img/ecodibergamo.acendine.jpg)
+**26-01-2018 Comune di Endine Gaiano, Provincia di Bergamo** - L'applicazione ideata da due studenti universitari, adottata dal Comune ricordera' ai cittadini le scadenze per tipo di rifiuti. [_L'Eco di Bergamo_]
+
 ## [RealTeam per i pompieri di Treviglio](https://realteamorg.github.io/img/ecodibergamo.jpg)
 **09-12-2016 Distaccamento dei Vigili Volontari di Treviglio, Bergamo** - L'evento: l'applicazione sviluppata da due universitari e` stata presentata ieri durante la festa di Santa Barbara. Il comandante: servono corsi per gli aspiranti volontari. [_L'Eco di Bergamo_]
 
