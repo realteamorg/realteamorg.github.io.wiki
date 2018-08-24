@@ -1,3 +1,6 @@
+# RealTeam 1.10 - Agosto 2018
+1. Dashboard a posizionamento assoluto per layout e rendering degli oggetti dedicato
+
 # RealTeam 1.9 - Giugno 2018
 1. restrizione degli stati pianificabili da calendario in base al ruolo utente
 2. visualizzazione di gruppi di oggetti nella dashboard
