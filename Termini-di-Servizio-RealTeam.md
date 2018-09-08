@@ -84,6 +84,6 @@ Le modalità di acquisto, di attivazione e di erogazione del servizio, la durata
 
 ## Art. 8 PRIVACY 
 
-RealTeam si conforma alle prescrizioni vigenti in materia di privacy e di trattamento dei dati personali. RealTeam non raccoglie o utilizza in alcun modo dati personali.
+RealTeam si conforma alle prescrizioni vigenti in materia di privacy e di trattamento dei dati personali. RealTeam non utilizza in alcun modo dati personali se non per il funzionamento corretto del servizio. I dati personali non sono condivisi o trasmessi ad alcun operatore esterno. Utilizzando il servizio RealTeam gli utenti danno il consenso implicito all'utilizzo dei loro data personali ai fini del funzionamento corretto del servizio.
 
 
