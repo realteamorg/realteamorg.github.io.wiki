@@ -7,6 +7,77 @@
 2. visualizzazione di gruppi di oggetti nella dashboard
 3. nuova funzione tabellone per la mobile app semplifica le prenotazioni dei turni
 4. analisi del tempo speso in vari stati nella mobile app
+### 5. Tabellone mobile 
+Il Tabellone è l’applicazione creata per la semplificazione delle pianificazioni di turni diurni e notturni, che mostra i ruoli occupati dagli utenti di ogni singolo giorno del mese selezionato. 
+Questa nuova funzionalità cerca di rispecchiare in modo preciso la tabella cartacea utilizzata nei distaccamenti, mostrando per colonna i ruoli e nelle righe i giorni del mese, mentre per ogni cella la tabella indicherà il nome degli utenti e la fascia oraria del turno di prenotazione, permettendo così di avere una visione completa e chiare delle pianificazioni fatte nel mese, riuscendo anche ad individuare immediatamente i ruoli non ancora coperti.
+
+<div align="center">
+<a href="https://realteamorg.github.io/screen/tabellone/tabellone.png">
+  <img src="https://realteamorg.github.io/screen/tabellone/tabellone.png" align="center" width="200" title="Tabellone Mobile">
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/screen/tabellone/tabellone.landscape.png">
+  <img src="https://realteamorg.github.io/screen/tabellone/tabellone.landscape.png" align="center" width="400" title="Tabellone Mobile Landscape" >
+</a>
+<br><br>Clicca un'immagine per ingrandire
+</div>
+
+
+### Come aprire il tabellone
+Per venire incontro all’esigenza di distinguere le pianificazioni notturne da quelle diurne, sono state crete due voci nel menu di RealTeam per accedere al Tabellone ma con le medesime configurazioni:
+ - **Turni Diurni:** configurato per mostrare/prenotare prenotazione in fascia oraria diurna (es. dalle 6:00 alle 22:00)
+ - **Turni Notturni:** configurato per mostrare/prenotare prenotazione in fascia oraria notturna (es. dalle 22:00 alle 6:00 del giorno successivo)
+
+<div align="center">
+<a href="https://realteamorg.github.io/screen/tabellone/tabellone.menu.png">
+  <img src="https://realteamorg.github.io/screen/tabellone/tabellone.menu.png" align="center" width="200" title="Tabellone Mobile menu">
+</a>
+<br><br>Clicca un'immagine per ingrandire
+</div>
+
+
+### Cambiare mese di visualizzazione
+Ad ogni apertura del Tabellone, verranno mostrare le pianificazioni del mese corrente, qualora si volesse cambiare il mese di visualizzazione, lo so può fare selezionando la casella del mese (in alto) e selezionare il mese desiderato dalla lista che comparirà.
+
+
+### Zoom e linee guida
+Per facilitare la consultazione e navigazione all’interno della tabella con i dispositivi mobile, sono state create funzionalità come:
+ - **Zoom:** Si può ingrandire o rimpicciolire la tabella a proprio piacimento con i due pulsanti “+” e “- “disposti in cima alla tabella
+ - **Line guida:** È possibile evidenziare un’intera riga e/o un’intera colonna, cliccando rispettivamente sul numero del giorno e/o sul nome del ruolo. Per deselezionare è sufficiente compiere nuovamente la stessa azione per selezionare. Pianificazione
+
+<div align="center">
+<a href="https://realteamorg.github.io/screen/tabellone/tabellone.lineeGuida.png">
+  <img src="https://realteamorg.github.io/screen/tabellone/tabellone.lineeGuida.png" align="center" width="200" title="Tabellone Mobile Linee Guida e Zoom ">
+</a>
+<br><br>Clicca un'immagine per ingrandire
+</div>
+
+
+### Pianificazione e dettagli
+Si possono effettuare pianificazioni cliccando sulle celle libere (indicante con il segno “-“), tranne che nei giorni passati dove il sistema li riconosce evidenziandoli in grigio scuro.
+Una volta effettuato il click, verrà mostrata una successiva schermata, in cui riepiloga il ruolo di prenotazione scelto, e permette di specificare data ed intervallo orario in cui si desidera pianificarsi.  
+
+**ATTENZIONE**
+ - Ricordiamo che l’intervallo orario selezionabile, è vincolato al tipo di configurazione prevista per lo specifica tabellone aperto.
+   - _Es. Se si sceglie il tabellone diurno, si possono effettuare solo prenotazioni che andranno dalle ore 6 fino alle ore 22._
+ - Non si possono effettuare prenotazioni che si sovrappongono (in termini di data e ora), con altre prenotazioni precedentemente effettuate.
+Per eliminare la pianificazione, l’utente dovrà selezionare la cella con il suo nome e confermare per l’eliminazione del turno, mentre se si seleziona la cella in cui è stata effettuata una prenotazione di un compagno di squadra, si avrà la possibilità di consultarne i dettagli.
+
+<div align="center">
+<a href="https://realteamorg.github.io/screen/tabellone/tabellone.popUpAdd.png">
+  <img src="https://realteamorg.github.io/screen/tabellone/tabellone.popUpAdd.png" align="center" width="200" title="Tabellone Mobile - prenotazione">
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/screen/tabellone/tabellone.popUpInfo.png">
+  <img src="https://realteamorg.github.io/screen/tabellone/tabellone.popUpInfo.png" align="center" width="200" title="Tabellone Mobile - Informazioni sulla prenotazione" >
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://realteamorg.github.io/screen/tabellone/tabellone.popUpDelate.png">
+  <img src="https://realteamorg.github.io/screen/tabellone/tabellone.popUpDelate.png" align="center" width="200" title="Tabellone Mobile - Eliminazione di una pianificazione" >
+</a>
+<br><br>Clicca un'immagine per ingrandire
+</div>
+
 
 # RealTeam 1.8 - Marzo 2018
 1. integrazione con Telegram per messaggistica in tempo reale
