@@ -7,7 +7,9 @@ Seguono una serie di esempi nell'ambito del processo di collaborazione delle squ
 [Pianificazioni di turni con il tabellone](#tabellone)<br>
 ***
 
-# Pianificazione della disponibilita' <a name="pianificazione"/>
+<a name="pianificazione"/>
+
+# Pianificazione della disponibilita' 
 
 Ai fini di una migliore collaborazione ed organizzazione, 
 le squadre pianificano la disponibilita' delle proprie risorse utilizzando
@@ -29,7 +31,9 @@ gli utenti (solo quelli interessati!) possono essere avvisati via Email o SMS.
 Il risultato e' un processo collaborativo piu' semplice, consistente e focalizzato
 che genera maggiore trasparenza di comunicazione e risparmio di tempo di gestione.
 
-# Risposta alla chiamata di emergenza <a name="intervento"/>
+<a name="intervento"/>
+
+# Risposta alla chiamata di emergenza 
 
 In assenza d'intervento il personale operativo non esegue azioni particolari e la RealTeam Dashboard in sede mostra la disponibilita' delle risorse in base ai turni e le pianificazioni del calendario. Appena arriva una chiamata, il vigile di turno mette in atto la seguente procedura utilizzando il proprio smartphone:
 
@@ -40,7 +44,9 @@ In assenza d'intervento il personale operativo non esegue azioni particolari e l
 
 Le applicazioni RealTeam _Mobile_ e _Dashboard_ permettono alla squadra di ottimizzare la risposta alle chiamate di emergenza, riducendo telefonate, comunicazioni concitate, stress e concentrandosi totalmente sulle attivita` critiche.
 
-# Gestione del livello di carburante nei mezzi <a name="mezzi"/>
+<a name="mezzi"/>
+
+# Gestione del livello di carburante nei mezzi 
 
 E' importante che i mezzi di soccorso di una squadra d'intervento siano sempre pronti per le emergenze, il che vuol dire riforniti di carburante (anche di acqua nel caso delle auto pompe). Inoltre non e' sempre possibile rifornire il mezzo dopo ogni intervento. Serve quindi un sistema che permetta a chi rientra in sede di registrare il livello di carburante e comunicare la necessita' di rifornimento. RealTeam puo' gestire e monitorare un parco mezzi in modo semplice ed efficace, per esempio:
 
@@ -48,7 +54,9 @@ E' importante che i mezzi di soccorso di una squadra d'intervento siano sempre p
 2. **Monitoraggio mezzi**: la dashboard mostra il livello di carburante dei mezzi.
 3. **Avviso di rifornimento**: quando il livello di carburante di un mezzo raggiunge un quarto o la riserva un SMS avvisa le risorse responsabili del rifornimento.
 
-# Notifica via SMS o Email <a name="notifica"/>
+<a name="notifica"/>
+
+# Notifica via SMS o Email 
 
 I messaggi SMS raggiungono gli smartphones via rete celluare e possono dare un supporto valido ed economico come funzione di allertamento primaria o secondaria, cioe' nel caso un sistema di allerta (e.g. cerca persone) sia gia' in uso. I messaggi email danno un valido supporto a funzioni di comunicazione meno critiche ma comunque utili. RealTeam puo' mandare messaggi SMS o email in base a vari criteri, per esempio:
 
@@ -57,6 +65,7 @@ I messaggi SMS raggiungono gli smartphones via rete celluare e possono dare un s
 3. **Avviso di rifornimento**: quando il livello di carburante di un mezzo raggiunge un quarto o la riserva un SMS avvisa le risorse responsabili del rifornimento.
 
 <a name="tabellone"/>
+
 # Pianificazioni di turni con il tabellone 
 
 Il Tabellone è l’applicazione creata per la semplificazione delle pianificazioni di turni diurni e notturni, che mostra i ruoli occupati dagli utenti di ogni singolo giorno del mese selezionato. 
