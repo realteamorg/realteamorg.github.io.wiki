@@ -56,7 +56,8 @@ I messaggi SMS raggiungono gli smartphones via rete celluare e possono dare un s
 2. **Avviso di disponibilita'**: quando un utente diventa disponibile come da pianificazione nel calendario un SMS o email lo avvisa automaticamente cosi' l'utente si prepara in modo efficace al periodo di disponibilita'.
 3. **Avviso di rifornimento**: quando il livello di carburante di un mezzo raggiunge un quarto o la riserva un SMS avvisa le risorse responsabili del rifornimento.
 
-# Pianificazioni di turni con il tabellone <a name="tabellone"/>
+<a name="tabellone"/>
+# Pianificazioni di turni con il tabellone 
 
 Il Tabellone è l’applicazione creata per la semplificazione delle pianificazioni di turni diurni e notturni, che mostra i ruoli occupati dagli utenti di ogni singolo giorno del mese selezionato. 
 Questa nuova funzionalità cerca di rispecchiare in modo preciso la tabella cartacea utilizzata nei distaccamenti, mostrando per colonna i ruoli e nelle righe i giorni del mese, mentre per ogni cella la tabella indicherà il nome degli utenti e la fascia oraria del turno di prenotazione, permettendo così di avere una visione completa e chiare delle pianificazioni fatte nel mese, riuscendo anche ad individuare immediatamente i ruoli non ancora coperti.
