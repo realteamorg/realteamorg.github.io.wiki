@@ -1,14 +1,21 @@
-[Come si comunica il proprio stato operativo?](#operativo)<br>
+[Come si comunica il proprio stato operativo alla centrale?](#operativo)<br>
 [Come si pianifica una sostituzione?](#sostituzione)<br>
 [Come posso accettare la chiamata con un click?](#chiamata)<br>
 [Come si utilizza RealTeam Habitat per il Comune di Endine Gaiano?](#Endine)<br>
 ***
 
 <a name="operativo"></a>
-### Come si comunica il proprio stato operativo?
+### Come si comunica il proprio stato operativo alla centrale?
 Questa e' la funzionalita' piu' semplice ed intuitiva della app RealTeam Mobile. Permette agli operatori di comunicare in tempo reale la propria disponibilita', presenza o assenza al distaccamento e alla sala operativa. 
 
 * Da smartphone aprire il menu (barra nera in alto) e cliccare _Stato_
+* La pagina mostra lo stato corrente, e.g. _Fuori Turno_ oppure _Presente_, e una serie di azioni possibili
+* Cliccare l'azione desiderata, e.g. _Entra in Sede_, _Diventa Assente_, etc...
+* La pagina mostra ora il nuovo stato operativo
+* La dashboard in centrale viene aggiornata istantaneamente
+* Questi passaggi possono essere ripetuti come si vuole per entrare nello stato desiderato
+
+Come visto sopra l'utilizzo e la comunicazione degli stati operativi sono semplicissimi, basta un click. Da notare che 
 
 <a name="sostituzione"></a>
 ### Come si pianifica una sostituzione? 
