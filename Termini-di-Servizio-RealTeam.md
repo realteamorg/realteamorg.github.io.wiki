@@ -2,31 +2,31 @@
 
 Benvenuti a RealTeam e grazie per utilizzare i nostri servizi. L'utilizzo dei nostri servizi implica che siete d'accordo con i termini di servizio descritti sotto. Per favore leggeteli attentamente.
 
-## ART. 1. SERVIZI OFFERTI E CONDIZIONI 
+## ART. 1 SERVIZI OFFERTI E CONDIZIONI 
 
-1.1. I servizi RealTeam vengono distribuiti nei modi ed alle condizioni in cui si trovano alla data della richiesta di attivazione del servizio così come descritti nel seguente documento che il Cliente, dichiara esplicitamente di conoscere ed accettare.
+1.1 I servizi RealTeam vengono distribuiti nei modi ed alle condizioni in cui si trovano alla data della richiesta di attivazione del servizio così come descritti nel seguente documento che il Cliente, dichiara esplicitamente di conoscere ed accettare.
  
-1.1.a. I servizi RealTeam possono essere acquistati secondo le varie offerte predisposte da RealTeam ed alle condizioni previste relativamente a ciascun servizio come descritto nella sezione Modalita' di Acquisto e Pagamento.
+1.1.a I servizi RealTeam possono essere acquistati secondo le varie offerte predisposte da RealTeam ed alle condizioni previste relativamente a ciascun servizio come descritto nella sezione Modalita' di Acquisto e Pagamento.
 
-1.2. I servizi RealTeam consistono nel porre a disposizione applicazioni software che il Cliente utilizza attraverso internet come servizio (SAAS = software as a service).
+1.2 I servizi RealTeam consistono nel porre a disposizione applicazioni software che il Cliente utilizza attraverso internet come servizio (SAAS = software as a service).
 
-1.2.a. I servizi applicativi possono essere forniti da server “dedicato” (un solo Cliente) o “condiviso” (più Clienti).
+1.2.a I servizi applicativi possono essere forniti da server “dedicato” (un solo Cliente) o “condiviso” (più Clienti).
  
-1.2.b. I servizi applicativi includono le seguenti applicazioni: 
+1.2.b I servizi applicativi includono le seguenti applicazioni: 
 - RealTeam Mobile
 - RealTeam Dashboard
 - RealTeam Analitica
 - RealTeam Calendario
 
-1.3. La fornitura include la “banda Internet” necessaria per l’utilizzo dell’applicazione.
+1.3 La fornitura include la “banda Internet” necessaria per l’utilizzo dell’applicazione.
 
-1.4. RealTeam fornisce l’assistenza necessaria nei modi ed alle condizioni indicati nella sezione Assistenza.
+1.4 RealTeam fornisce l’assistenza necessaria nei modi ed alle condizioni indicati nella sezione Assistenza.
 
-1.5. RealTeam si appoggia a fornitori esterni di server e Java hosting, trasmissione messaggi SMS e email, e dipende da essi per parametri di servizio quali la disponibilita', le prestazioni, la correttezza di trasmissione, e la rapidita' di risposta per le richieste di assistenza.
+1.5 RealTeam si appoggia a fornitori esterni di server e Java hosting, trasmissione messaggi SMS e email, e dipende da essi per parametri di servizio quali la disponibilita', le prestazioni, la correttezza di trasmissione, e la rapidita' di risposta per le richieste di assistenza.
 
-## Art. 2. UTILIZZAZIONE
+## Art. 2 UTILIZZAZIONE
 
-2.1. RealTeam mette a disposizione in favore del Cliente le applicazioni descritte nel Art 1. effettuando le operazioni necessarie ad ospitarle su server e curando gli adempimenti richiesti ai fini dell’accesso delle applicazioni sulla rete Internet da parte del Cliente nonché ai fini del funzionamento del sistema. Il Cliente potrà usufruire delle applicazioni a sua disposizione immettendovi i propri dati fino al raggiungimento della capacità massima dello spazio sul server, per gli usi consentiti dalle applicazioni. 
+2.1 RealTeam mette a disposizione in favore del Cliente le applicazioni descritte nel Art 1. effettuando le operazioni necessarie ad ospitarle su server e curando gli adempimenti richiesti ai fini dell’accesso delle applicazioni sulla rete Internet da parte del Cliente nonché ai fini del funzionamento del sistema. Il Cliente potrà usufruire delle applicazioni a sua disposizione immettendovi i propri dati fino al raggiungimento della capacità massima dello spazio sul server, per gli usi consentiti dalle applicazioni. 
 
 2.2 L’immissione di dati avviene ad opera del Cliente o di chi per lui sia stato incaricato, con la partecipazione di RealTeam durante la configurazione iniziale. RealTeam rimane del tutto estranea alla predetta attività di immissione della quale pertanto declina ogni responsabilità dopo la fase di configurazione.
  
@@ -36,13 +36,13 @@ Benvenuti a RealTeam e grazie per utilizzare i nostri servizi. L'utilizzo dei no
 
 2.4 In caso di controversia con terzi in merito al servizio, RealTeam si riserva di sospendere immediatamente il servizio in attesa della definizione della controversia, restando in ogni caso escluso ogni rimborso, indennizzo o responsabilità di RealTeam per il mancato utilizzo dei servizi offerti da parte del Cliente nel periodo di sospensione.
  
-## Art. 3. RESPONSABILITA’ 
+## Art. 3 RESPONSABILITA’ 
 
-3.1. Il Cliente prende atto e concorda che RealTeam fornisce il proprio servizio software e l’allacciamento alla rete Internet tramite fornitori hosting e di messaggistica (SMS, email, etc) esterni e declina ogni responsabilita' in caso di malfunzionamento di questi fornitori.
+3.1 Il Cliente prende atto e concorda che RealTeam fornisce il proprio servizio software e l’allacciamento alla rete Internet tramite fornitori hosting e di messaggistica (SMS, email, etc) esterni e declina ogni responsabilita' in caso di malfunzionamento di questi fornitori.
 
-3.1.a. Il Cliente prende atto che l’utilizzo dei servizi forniti da RealTeam in collaborazione con altre infrastrutture è limitato dai confini e dalle norme stabilite dai gestori dei medesimi servizi, nonché dalle legislazioni vigenti nei Paesi che ospitano tali servizi e da quelle internazionali in materia. Il Cliente prende atto ed accetta che sono sempre possibili interruzioni tecniche dei servizi dovute a guasti e malfunzionamenti delle macchine e dei software, siano essi di proprietà di RealTeam o dei suoi fornitori. 
+3.1.a Il Cliente prende atto che l’utilizzo dei servizi forniti da RealTeam in collaborazione con altre infrastrutture è limitato dai confini e dalle norme stabilite dai gestori dei medesimi servizi, nonché dalle legislazioni vigenti nei Paesi che ospitano tali servizi e da quelle internazionali in materia. Il Cliente prende atto ed accetta che sono sempre possibili interruzioni tecniche dei servizi dovute a guasti e malfunzionamenti delle macchine e dei software, siano essi di proprietà di RealTeam o dei suoi fornitori. 
 
-3.1.b. Parimenti RealTeam declina ogni responsabilità per danni ed eventuali disservizi provocati da malfunzionamenti del software, attacchi hackers o provocati da eventuali stop dei servers o da danneggiamento di files presenti sul disco. 
+3.1.b Parimenti RealTeam declina ogni responsabilità per danni ed eventuali disservizi provocati da malfunzionamenti del software, attacchi hackers o provocati da eventuali stop dei servers o da danneggiamento di files presenti sul disco. 
  
 ## Art. 4 MODALITA' DI ACQUISTO E PAGAMENTO
 
@@ -52,11 +52,11 @@ Le modalità di acquisto, di attivazione e di erogazione del servizio, la durata
 
 4.2 Una volta evidenziato l’avvenuto pagamento con accredito sul conto corrente od altro mezzo, RealTeam emette regolare fattura elettronica. 
 
-4.2.a. In caso di insolvenza prolungata per oltre 15 giorni, RealTeam si riserva il diritto di sospendere l'assistenza. 
+4.2.a In caso di insolvenza prolungata per oltre 15 giorni, RealTeam si riserva il diritto di sospendere l'assistenza. 
 
-4.2.b. In caso di insolvenza prolungata per oltre 30 giorni, RealTeam si riserva il diritto di sospendere l'utenza senza preavviso. 
+4.2.b In caso di insolvenza prolungata per oltre 30 giorni, RealTeam si riserva il diritto di sospendere l'utenza senza preavviso. 
 
-## Art. 5. ASSISTENZA E MANUTENZIONE
+## Art. 5 ASSISTENZA E MANUTENZIONE
 
 5.1 Il corrispettivo concordato per l’erogazione dei servizi prescelti comprende interventi di ordinaria assistenza espletata via forum online per la risoluzione di problematiche tecniche di “normale” gestione. 
 
