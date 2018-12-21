@@ -14,7 +14,7 @@ Questa e' la funzionalita' piu' semplice ed intuitiva della app RealTeam Mobile.
 * La pagina mostra ora il nuovo stato operativo e la dashboard in centrale viene aggiornata istantaneamente
 * Questi passaggi possono essere ripetuti come si vuole per entrare nello stato desiderato
 
-Come visto sopra l'utilizzo e la comunicazione degli stati operativi sono semplicissimi, basta un click. Da notare che gli stati operativi sono gestiti manualmente dallo smartphone, quindi uno stato operativo non cambia finche' non si clicca una azione o si ritorna alla gestione automatica degli stati dal calendario. Per tornare alla gestione automatica si utilizza l'azione _Torna a Calendario_.
+Come visto sopra la comunicazione degli stati operativi e' semplicissima, basta un click. Da notare che gli stati operativi sono gestiti manualmente dallo smartphone, quindi uno stato operativo non cambia finche' non si clicca una azione o si ritorna alla gestione automatica degli stati dal calendario. Per tornare alla gestione automatica si utilizza l'azione _Torna a Calendario_.
 
 <a name="sostituzione"></a>
 ### Come si pianifica una sostituzione? 
