@@ -23,6 +23,14 @@ Come visto sopra la comunicazione degli stati operativi e' semplicissima, basta 
 Ogni utente utilizza il calendario personale per indicare periodi di disponibilita' o assenza. Per esempio, pianifica un turno festivo da autista oppure un'assenza di 2 settimane per ferie. Il calendario su utilizza come segue:
 
 * Da smartphone aprire il menu (barra nera in alto) e cliccare _Il mio calendario_
+* La Mobile app mostra un bottone _Aggiungi_ e la lista di pianificazioni future
+* Clicca _Aggiungi_ per programmare un nuovo periodo di disponibilita' o assenza
+* Seleziona lo stato pianificato desiderato, e.g. _Vigile Pianificato_ oppure _Assente Pianificato_
+* Seleziona giorno e ora di inizio e giorno e ora di fine
+* Scrivi una nota che verra' mostrata sulla dashboard durante il periodo indicato insieme allo stato pianificato
+* Clicca _Aggiungi_ per confermare e inserire la pianificazione nel calendario
+
+Notare che la pianificazione verra' mostrata nella dashboard in tempo reale durante il periodo indicato, quindi se e' nel futuro non si vede finche' non si raggiunge il giorno e ora di inizio. Quando si raggiunge l'inizio pianificato la dashboard mostra lo stato pianificato e la nota corrispondente a patto che l'utente non si trovi in uno stato operativo gestito manualmente. Per mostrare lo stato pianificato si utilizza l'azione _Torna a Calendario_.
 ***
 
 <a name="sostituzione"></a>
