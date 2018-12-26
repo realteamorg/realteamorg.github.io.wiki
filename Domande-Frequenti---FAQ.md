@@ -20,7 +20,7 @@ Come visto sopra la comunicazione degli stati operativi e' semplicissima, basta 
 
 <a name="calendario"></a>
 ### Come si pianifica la disponibilita' col calendario?
-Ogni utente utilizza il calendario personale per indicare periodi di disponibilita' o assenza. Per esempio, pianifica un turno festivo da autista oppure un'assenza di 2 settimane per ferie. Il calendario su utilizza come segue:
+Ogni utente utilizza il calendario personale per indicare periodi di disponibilita' o assenza. Per esempio, si puo' pianificare un turno festivo da autista oppure un'assenza di 2 settimane per ferie. Il calendario su utilizza come segue:
 
 * Da smartphone aprire il menu (barra nera in alto) e cliccare _Il mio calendario_
 * La Mobile app mostra un bottone _Aggiungi_ e la lista di pianificazioni future
@@ -31,6 +31,8 @@ Ogni utente utilizza il calendario personale per indicare periodi di disponibili
 * Clicca _Aggiungi_ per confermare e inserire la pianificazione nel calendario
 
 Notare che la pianificazione verra' mostrata nella dashboard in tempo reale durante il periodo indicato, quindi se e' nel futuro non si vede finche' non si raggiunge il giorno e ora di inizio. Quando si raggiunge l'inizio pianificato la dashboard mostra lo stato pianificato e la nota corrispondente a patto che l'utente non si trovi in uno stato operativo gestito manualmente. Per mostrare lo stato pianificato si utilizza l'azione _Torna a Calendario_.
+
+Per rimuovere una pianificazione si torna al _Il mio calendario_, si individua il periodo pianificato nella lista delle pianificazioni mostrata sotto il bottone _Aggiungi_ e si clicca il bottone rotondo con la _X_.
 ***
 
 <a name="sostituzione"></a>
