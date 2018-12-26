@@ -1,4 +1,5 @@
 [Come si comunica il proprio stato operativo alla centrale?](#operativo)<br>
+[Come si pianifica la disponibilita' col calendario?](#calendario)<br>
 [Come si pianifica una sostituzione?](#sostituzione)<br>
 [Come posso accettare la chiamata con un click?](#chiamata)<br>
 [Come si utilizza RealTeam Habitat per il Comune di Endine Gaiano?](#Endine)<br>
@@ -15,6 +16,7 @@ Questa e' la funzionalita' piu' semplice ed intuitiva della app RealTeam Mobile.
 * Questi passaggi possono essere ripetuti come si vuole per entrare nello stato desiderato
 
 Come visto sopra la comunicazione degli stati operativi e' semplicissima, basta un click. Da notare che gli stati operativi sono gestiti manualmente dallo smartphone, quindi uno stato operativo non cambia finche' non si clicca una azione o si ritorna alla gestione automatica degli stati dal calendario. Per tornare alla gestione automatica si utilizza l'azione _Torna a Calendario_.
+***
 
 <a name="sostituzione"></a>
 ### Come si pianifica una sostituzione? 
@@ -28,6 +30,7 @@ La funzione di _Sostituzione_ permette all'utente loggato (**sostituito**) di fa
 * Aggiungi
 
 Una volta completata la sostituzione i calendari dei due utenti mostrano i periodi pianificati di assenza per il **sostituito** e disponibilita' per il **sostituente**. Nel caso la funzione di notifica sia stata configurata un SMS o email sono inviati al **sostituente** per confermare la sostituzione.
+***
 
 <a name="chiamata"></a>
 ### Come posso accettare la chiamata con un click? 
@@ -38,6 +41,7 @@ Una volta completata la sostituzione i calendari dei due utenti mostrano i perio
 * Salvare la nuova icona su smartphone con un nome appropriato, e.g. _RealTeam Accetta Chiamata_
 * Ora, se l'utente e' in uno stato che permette l'azione _AccettaChiamata_, quando si clicca sulla nuova icona si va direttamente allo stato _In Arrivo_
 * Si puo' continuare ad utilizzare l'applicazione Mobile
+***
 
 <a name="Endine"></a>
 ### Come si utilizza RealTeam Habitat per il Comune di Endine Gaiano? 
