@@ -18,6 +18,13 @@ Questa e' la funzionalita' piu' semplice ed intuitiva della app RealTeam Mobile.
 Come visto sopra la comunicazione degli stati operativi e' semplicissima, basta un click. Da notare che gli stati operativi sono gestiti manualmente dallo smartphone, quindi uno stato operativo non cambia finche' non si clicca una azione o si ritorna alla gestione automatica degli stati dal calendario. Per tornare alla gestione automatica si utilizza l'azione _Torna a Calendario_.
 ***
 
+<a name="calendario"></a>
+### Come si pianifica la disponibilita' col calendario?
+Ogni utente utilizza il calendario personale per indicare periodi di disponibilita' o assenza. Per esempio, pianifica un turno festivo da autista oppure un'assenza di 2 settimane per ferie. Il calendario su utilizza come segue:
+
+* Da smartphone aprire il menu (barra nera in alto) e cliccare _Il mio calendario_
+***
+
 <a name="sostituzione"></a>
 ### Come si pianifica una sostituzione? 
 La funzione di _Sostituzione_ permette all'utente loggato (**sostituito**) di farsi sostituire da un altro utente (**sostituente**), definendo il periodo e lo stato utilizzato dal sostituente. La _Sostituzione_ aggiorna il calendario di entrambi gli utenti con una nota descrittiva.
