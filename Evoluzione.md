@@ -26,6 +26,17 @@ Il Tabellone è l’applicazione creata per la semplificazione delle pianificazi
 <br><br>Clicca un'immagine per ingrandire
 </div>
 
+### Analisi del tempo speso
+
+Possiamo analizzare in dettaglio come il tempo e' stato speso dalle risorse in periodi di interesse, e.g. settimanalmente, mensilmente, etc... 
+
+<div align="center">
+<a href="https://realteamorg.github.io/screen/analisi.presenza.blanked.png">
+  <img src="https://realteamorg.github.io/screen/analisi.presenza.blanked.png" align="center" width="450" title="Analisi del tempo speso">
+</a>
+<br><br>Clicca un'immagine per ingrandire
+</div>
+
 # RealTeam 1.8 - Marzo 2018
 1. integrazione con Telegram per messaggistica in tempo reale
 2. registrazione della storia delle transizioni e del tempo speso in ogni stato
