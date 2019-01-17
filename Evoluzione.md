@@ -1,10 +1,10 @@
 # RealTeam 1.11 - Gennaio 2019
-1. Dashboard compatta, mostra solo gli stati di interesse, e.g. risorse disponibili
-2. Generazione automatica e invio del foglio di reperibilita' al comando, e.g. squadre di intervento
+1. dashboard compatta, mostra solo gli stati di interesse, e.g. risorse disponibili
+2. generazione automatica e invio del foglio di reperibilita' al comando, e.g. squadre di intervento
 
 # RealTeam 1.10 - Ottobre 2018
-1. Dashboard a posizionamento assoluto con layout e rendering degli oggetti dedicato
-2. Amministrazione semplificata di utenti e oggetti
+1. dashboard a posizionamento assoluto con layout e rendering degli oggetti dedicato
+2. amministrazione semplificata di utenti e oggetti
 
 # RealTeam 1.9 - Giugno 2018
 1. restrizione degli stati pianificabili da calendario in base al ruolo utente
