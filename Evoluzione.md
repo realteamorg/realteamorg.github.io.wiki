@@ -32,7 +32,7 @@ Possiamo analizzare in dettaglio come il tempo e' stato speso dalle risorse in p
 
 <div align="center">
 <a href="https://realteamorg.github.io/screen/analisi.presenza.blanked.png">
-  <img src="https://realteamorg.github.io/screen/analisi.presenza.blanked.png" align="center" width="550" title="Analisi del tempo speso" style="border:1px solid black">
+  <img src="https://realteamorg.github.io/screen/analisi.presenza.blanked.png" align="center" width="600" title="Analisi del tempo speso" style="border:1px solid black">
 </a>
 <br><br>Clicca un'immagine per ingrandire
 </div>
