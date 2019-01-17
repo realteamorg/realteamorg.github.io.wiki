@@ -28,7 +28,7 @@ Il Tabellone è l’applicazione creata per la semplificazione delle pianificazi
 
 ### Analisi del tempo speso
 
-Possiamo analizzare in dettaglio come il tempo e' stato speso dalle risorse in periodi di interesse, e.g. per settimana, mese, etc... 
+Possiamo analizzare in dettaglio come il tempo e' stato speso dalle risorse in periodi di interesse, e.g. per settimana, mese, etc... L'esempio mostra quanto gli operatori di una squadra di intervento erano presenti, disponibili, assenti, etc... nel mese di Luglio 2018.
 
 <div align="center">
 <a href="https://realteamorg.github.io/screen/analisi.presenza.blanked.png">
