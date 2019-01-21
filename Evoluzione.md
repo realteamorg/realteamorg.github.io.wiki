@@ -1,6 +1,7 @@
 # RealTeam 1.11 - Gennaio 2019
 1. dashboard compatta, mostra solo gli stati di interesse, e.g. risorse disponibili
 2. generazione automatica del foglio di reperibilita' e invio al comando, e.g. squadre di intervento
+3. statistica mensile della partecipazione ai turni diurni e notturni
 
 # RealTeam 1.10 - Ottobre 2018
 1. dashboard a posizionamento assoluto con layout e rendering degli oggetti dedicato
