@@ -3,7 +3,12 @@
 2. generazione automatica del foglio di reperibilita' e invio al comando, e.g. squadre di intervento
 3. statistica mensile della partecipazione ai turni diurni e notturni
 
-![screen shot 2019-01-23 at 18 22 55](https://user-images.githubusercontent.com/4476692/51625028-7ac8f580-1f3c-11e9-985e-917571dca048.png)
+<div align="center">
+<a href="https://user-images.githubusercontent.com/4476692/51625028-7ac8f580-1f3c-11e9-985e-917571dca048.png">
+  <img src="https://user-images.githubusercontent.com/4476692/51625028-7ac8f580-1f3c-11e9-985e-917571dca048.png" align="center" width="600" title="Analisi del tempo speso" border="1">
+</a>
+<br>Clicca un'immagine per ingrandire
+</div>
 
 # RealTeam 1.10 - Ottobre 2018
 1. dashboard a posizionamento assoluto con layout e rendering degli oggetti dedicato
