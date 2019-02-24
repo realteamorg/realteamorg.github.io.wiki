@@ -1,3 +1,10 @@
+# RealTeam 1.12 - Marzo 2019
+1. applicazione di gestione progetti (project management office)
+   - schedulazione risorse
+   - inserimento attivita' giornaliere
+   - monitoraggio e analisi del tempo speso
+   - riconciliazione delle attivita' schedulate con quelle reali
+
 # RealTeam 1.11 - Gennaio 2019
 1. dashboard compatta, mostra solo gli stati di interesse, e.g. risorse disponibili
 2. generazione automatica del foglio di reperibilita' e invio al comando, e.g. squadre di intervento
