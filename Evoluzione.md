@@ -6,6 +6,13 @@
    - riconciliazione delle attivita' schedulate con quelle reali
 2. generazione, archiviazione e accesso online a reports, e.g. foglio di reperibilita'
 
+<div align="center">
+<a href="https://realteamorg.github.io/img/foglio.di.reperibilita.png">
+  <img src="https://realteamorg.github.io/img/foglio.di.reperibilita.png" align="center" width="300" title="Foglio di Reperibilita'">
+</a>
+<br><br>Clicca un'immagine per ingrandire
+</div>
+
 # RealTeam 1.11 - Gennaio 2019
 1. dashboard compatta, mostra solo gli stati di interesse, e.g. risorse disponibili
 2. generazione automatica del foglio di reperibilita' e invio al comando, e.g. squadre di intervento
