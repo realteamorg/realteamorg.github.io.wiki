@@ -4,6 +4,7 @@
    - inserimento attivita' giornaliere
    - monitoraggio e analisi del tempo speso
    - riconciliazione delle attivita' schedulate con quelle reali
+2. generazione, archiviazione e accesso online a reports, e.g. foglio di reperibilita'
 
 # RealTeam 1.11 - Gennaio 2019
 1. dashboard compatta, mostra solo gli stati di interesse, e.g. risorse disponibili
