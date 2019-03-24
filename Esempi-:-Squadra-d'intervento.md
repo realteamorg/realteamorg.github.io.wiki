@@ -4,6 +4,7 @@ Seguono una serie di esempi nell'ambito del processo di collaborazione delle squ
 [Risposta alla chiamata di emergenza](#intervento)<br>
 [Notifica via SMS o Email](#notifica)<br>
 [Pianificazioni di turni con il tabellone](#tabellone)<br>
+[Gestione fogli di reperibilita'](#foglio)<br>
 [Gestione del livello di carburante nei mezzi](#mezzi)<br>
 ***
 
