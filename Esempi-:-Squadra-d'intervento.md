@@ -135,7 +135,12 @@ Per eliminare la pianificazione, l’utente dovrà selezionare la cella con il s
 
 Alcune squadre di intervento utilizzano il foglio di reperibilita' per comunicare alla centrale o sala operativa quali operatori e risorse sono disponibili per gli interventi. Tipicamente questo foglio viene compilato manualmente dai capisquadra all'inizio di ogni turno e inviato alla centrale via email o fax. RealTeam include una funzione di reporting che permette di generare il foglio di reperibilita' in modo automatico in base alla disponibilita' pianificata. I reports possono includere qualunque informazione gestita dalla piattaforma come la situazione di operativita', le pianificazioni di calendario, etc. Una volta generati i reports vengono inviati ai destinatari via email e archiviati online, cosi' sono sempre accessibili ai responsabili e amministratori della squadra. Sotto un esempio del foglio di reperibilita' utilizzato dal distaccamento di Maletto, CA.
 
-
+<div align="center">
+<a href="https://realteamorg.github.io/screen/foglio.png">
+  <img src="https://realteamorg.github.io/screen/foglio.png" align="center" width="200" title="Foglio di reperibilita' ">
+</a>
+<br><br>Clicca un'immagine per ingrandire
+</div>
 
 <a name="mezzi"/>
 
