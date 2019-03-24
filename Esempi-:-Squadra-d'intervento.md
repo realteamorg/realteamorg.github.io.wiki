@@ -137,7 +137,7 @@ Alcune squadre di intervento utilizzano il foglio di reperibilita' per comunicar
 
 <div align="center">
 <a href="https://realteamorg.github.io/screen/foglio.png">
-  <img src="https://realteamorg.github.io/screen/foglio.png" align="center" width="200" title="Foglio di reperibilita' ">
+  <img src="https://realteamorg.github.io/screen/foglio.png" align="center" width="500" title="Foglio di reperibilita' ">
 </a>
 <br><br>Clicca un'immagine per ingrandire
 </div>
