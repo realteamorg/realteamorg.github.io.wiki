@@ -44,16 +44,6 @@ In assenza d'intervento il personale operativo non esegue azioni particolari e l
 
 Le applicazioni RealTeam _Mobile_ e _Dashboard_ permettono alla squadra di ottimizzare la risposta alle chiamate di emergenza, riducendo telefonate, comunicazioni concitate, stress e concentrandosi totalmente sulle attivita` critiche.
 
-<a name="mezzi"/>
-
-# Gestione del livello di carburante nei mezzi 
-
-E' importante che i mezzi di soccorso di una squadra d'intervento siano sempre pronti per le emergenze, il che vuol dire riforniti di carburante (anche di acqua nel caso delle auto pompe). Inoltre non e' sempre possibile rifornire il mezzo dopo ogni intervento. Serve quindi un sistema che permetta a chi rientra in sede di registrare il livello di carburante e comunicare la necessita' di rifornimento. RealTeam puo' gestire e monitorare un parco mezzi in modo semplice ed efficace, per esempio:
-
-1. **Registrazione livello**: un autista registra il livello di carburante dal suo smartphone al rientro in sede.
-2. **Monitoraggio mezzi**: la dashboard mostra il livello di carburante dei mezzi.
-3. **Avviso di rifornimento**: quando il livello di carburante di un mezzo raggiunge un quarto o la riserva un SMS avvisa le risorse responsabili del rifornimento.
-
 <a name="notifica"/>
 
 # Notifica via SMS o Email 
@@ -137,3 +127,13 @@ Per eliminare la pianificazione, l’utente dovrà selezionare la cella con il s
 </a>
 <br><br>Clicca un'immagine per ingrandire
 </div>
+
+<a name="mezzi"/>
+
+# Gestione del livello di carburante nei mezzi 
+
+E' importante che i mezzi di soccorso di una squadra d'intervento siano sempre pronti per le emergenze, il che vuol dire riforniti di carburante (anche di acqua nel caso delle auto pompe). Inoltre non e' sempre possibile rifornire il mezzo dopo ogni intervento. Serve quindi un sistema che permetta a chi rientra in sede di registrare il livello di carburante e comunicare la necessita' di rifornimento. RealTeam puo' gestire e monitorare un parco mezzi in modo semplice ed efficace, per esempio:
+
+1. **Registrazione livello**: un autista registra il livello di carburante dal suo smartphone al rientro in sede.
+2. **Monitoraggio mezzi**: la dashboard mostra il livello di carburante dei mezzi.
+3. **Avviso di rifornimento**: quando il livello di carburante di un mezzo raggiunge un quarto o la riserva un SMS avvisa le risorse responsabili del rifornimento.
