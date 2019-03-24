@@ -2,9 +2,9 @@ Seguono una serie di esempi nell'ambito del processo di collaborazione delle squ
 
 [Pianificazione della disponibilita'](#pianificazione)<br>
 [Risposta alla chiamata di emergenza](#intervento)<br>
-[Gestione del livello di carburante nei mezzi](#mezzi)<br>
 [Notifica via SMS o Email](#notifica)<br>
 [Pianificazioni di turni con il tabellone](#tabellone)<br>
+[Gestione del livello di carburante nei mezzi](#mezzi)<br>
 ***
 
 <a name="pianificazione"/>
