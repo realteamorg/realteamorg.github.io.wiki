@@ -4,7 +4,8 @@
    - inserimento attivita' giornaliere
    - monitoraggio e analisi del tempo speso
    - riconciliazione delle attivita' schedulate con quelle reali
-2. generazione, archiviazione e accesso online a reports, e.g. foglio di reperibilita'
+2. esecuzione di azioni a cascata, e.g. invio notifica email e generazione report
+3. generazione, archiviazione e accesso online a reports, e.g. foglio di reperibilita'
 
 <div align="center">
 <a href="https://realteamorg.github.io/img/foglio.di.reperibilita.png">
