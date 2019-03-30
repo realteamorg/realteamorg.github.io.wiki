@@ -11,18 +11,18 @@
 <a href="https://realteamorg.github.io/img/foglio.di.reperibilita.png">
   <img src="https://realteamorg.github.io/img/foglio.di.reperibilita.png" align="center" width="300" title="Foglio di Reperibilita'">
 </a>
-<br><br>Clicca un'immagine per ingrandire
+<br>Clicca un'immagine per ingrandire
 </div>
-
+<br>
 4. vista tabulare dei dati analitici di un chart
 
 <div align="center">
 <a href="https://realteamorg.github.io/screen/chart.tabular.png">
   <img src="https://realteamorg.github.io/screen/chart.tabular.png" align="center" width="300" title="Vista analitica tabulare">
 </a>
-<br><br>Clicca un'immagine per ingrandire
+<br>Clicca un'immagine per ingrandire
 </div>
-
+<br>
 # RealTeam 1.11 - Gennaio 2019
 1. dashboard compatta, mostra solo gli stati di interesse, e.g. risorse disponibili
 2. generazione automatica del foglio di reperibilita' e invio al comando, e.g. squadre di intervento
