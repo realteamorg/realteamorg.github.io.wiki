@@ -22,7 +22,7 @@
 </a>
 <br>Clicca un'immagine per ingrandire
 </div>
-<br>
+
 # RealTeam 1.11 - Gennaio 2019
 1. dashboard compatta, mostra solo gli stati di interesse, e.g. risorse disponibili
 2. generazione automatica del foglio di reperibilita' e invio al comando, e.g. squadre di intervento
