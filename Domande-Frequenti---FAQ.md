@@ -52,6 +52,7 @@ Una volta completata la sostituzione i calendari dei due utenti mostrano i perio
 <a name="chiamata"></a>
 ### Come posso accettare la chiamata con un click? 
 * Configurare una nuova icona del browser su smartphone
+* Sloggarsi dalla app premendo il tasto _Esci_ dal menu
 * Inserire il link all'applicazione Mobile con il parametro _azione_ come sotto
   * `http://realteam.it/<link mobile app>?azione=AccettaChiamata`
   * chiedete all'amministratore per i valori corretti di _link mobile app_ e _azione_
