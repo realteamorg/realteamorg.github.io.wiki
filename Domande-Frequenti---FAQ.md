@@ -55,7 +55,7 @@ Una volta completata la sostituzione i calendari dei due utenti mostrano i perio
 * Uscire dalla app premendo il tasto _Esci_ dal menu, tornando alla pagina  di login
 * Inserire il link all'applicazione Mobile con il parametro _azione_ come sotto
   * `http://realteam.it/<link mobile app>?azione=<azione>`
-  * chiedete all'amministratore per i valori corretti di _<link mobile app>_ e _<azione>_
+  * chiedete all'amministratore per i valori corretti di `<link mobile app>` e `<azione>`
   * ricaricare la pagina di login
 * Salvare la nuova icona su smartphone con un nome appropriato, e.g. _RealTeam Accetta Chiamata_
 * Ora, se l'utente e' in uno stato che permette l'azione _AccettaChiamata_, quando si clicca sulla nuova icona si va direttamente allo stato _In Arrivo_
