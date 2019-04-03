@@ -1,3 +1,6 @@
+# RealTeam 1.13 - Maggio 2019
+1. miglioramenti di gestione, e.g. persistenza dello stato
+
 # RealTeam 1.12 - Marzo 2019
 1. applicazione di gestione progetti (project management office)
    - schedulazione risorse
