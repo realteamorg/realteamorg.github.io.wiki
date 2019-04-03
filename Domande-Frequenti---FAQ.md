@@ -56,8 +56,9 @@ Si deve configurare una nuova icona del browser su smartphone come segue:
 * Inserire il link all'applicazione Mobile con il parametro _azione_ come sotto
   * `http://realteam.it/<link mobile app>?azione=<azione>`
   * chiedete all'amministratore per i valori corretti di `<link mobile app>` e `<azione>`
-  * ricaricare la pagina di login
+  * ricaricare la pagina di login e verificare che il link e' corretto
 * Salvare la nuova icona su smartphone con un nome appropriato, e.g. _RealTeam Accetta Chiamata_
+* Effettuare il login
 * Ora, se l'utente e' in uno stato che permette l'azione _AccettaChiamata_, quando si clicca sulla nuova icona si va direttamente allo stato _In Arrivo_
 * Si puo' continuare ad utilizzare l'applicazione Mobile
 ***
