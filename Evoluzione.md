@@ -1,6 +1,7 @@
 # RealTeam 1.13 - Aprile 2019
 1. miglioramenti di gestione, e.g. persistenza dello stato
 2. vista tabulare del calendario
+3. correzione del tempo visualizzato in base al fuso orario degli oggetti
 
 # RealTeam 1.12 - Marzo 2019
 1. applicazione di gestione progetti (project management office)
