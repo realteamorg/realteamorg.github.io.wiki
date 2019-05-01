@@ -151,3 +151,15 @@ E' importante che i mezzi di soccorso di una squadra d'intervento siano sempre p
 1. **Registrazione livello**: un autista registra il livello di carburante dal suo smartphone al rientro in sede.
 2. **Monitoraggio mezzi**: la dashboard mostra il livello di carburante dei mezzi.
 3. **Avviso di rifornimento**: quando il livello di carburante di un mezzo raggiunge un quarto o la riserva un SMS avvisa le risorse responsabili del rifornimento.
+
+<a name="tipologia"/>
+
+# Tipi di processi di coordinamento
+
+Dopo vari anni di collaborazione e supporto alle squadre di intervento dei vigili del fuoco volontari sul territorio italiano possiamo identificare 3 fondamentali tipologie dei processi di collaborazione utilizzati:
+
+1. gestione operativa in tempo reale (treviglio)
+2. gestione pianificata (maletto, gazzaniga)
+3. gestione mista con allertamento e integrazione a livello comando (lodi)
+
+
