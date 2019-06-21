@@ -1,3 +1,12 @@
+# RealTeam 1.15 - Giugno 2019
+1. possibilita' di inserimento dati durante l'esecuzione di azioni
+   - per esempio, si inseriscono chilometri e localita' con le azioni operative dei mezzi
+2. generazione di reportistica in base ai dati inseriti con l'esecuzione di azioni
+
+# RealTeam 1.14 - Maggio 2019
+1. integrazione del reporting di applicazioni multiple
+   - per esempio, il foglio di reperibilita' contiene lo stato della squadra e l'operativita' dei mezzi
+
 # RealTeam 1.13 - Aprile 2019
 1. miglioramenti di gestione, e.g. persistenza dello stato
 2. vista tabulare del calendario
