@@ -7,6 +7,14 @@
 1. integrazione del reporting di applicazioni multiple
    - per esempio, il foglio di reperibilita' contiene lo stato della squadra e l'operativita' dei mezzi
 
+<div align="center">
+<a href="https://realteamorg.github.io/img/Foglio di reperibilita.mezzi.png">
+  <img src="https://realteamorg.github.io/img/Foglio di reperibilita.mezzi.png" align="center" width="300" title="Foglio di reperibilita con operativita' dei mezzi'">
+</a>
+<br>Clicca un'immagine per ingrandire
+</div>
+<br>
+
 # RealTeam 1.13 - Aprile 2019
 1. miglioramenti di gestione, e.g. persistenza dello stato
 2. vista tabulare del calendario
