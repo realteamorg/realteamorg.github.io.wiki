@@ -9,7 +9,7 @@
 
 <div align="center">
 <a href="https://realteamorg.github.io/img/Foglio di reperibilita.mezzi.png">
-  <img src="https://realteamorg.github.io/img/Foglio di reperibilita.mezzi.png" align="center" width="300" title="Foglio di reperibilita' con operativita' dei mezzi" border="1">
+  <kbd><img src="https://realteamorg.github.io/img/Foglio di reperibilita.mezzi.png" align="center" width="300" title="Foglio di reperibilita' con operativita' dei mezzi"></kbd>
 </a>
 <br>Clicca un'immagine per ingrandire
 </div>
