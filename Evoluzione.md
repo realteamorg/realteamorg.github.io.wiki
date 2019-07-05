@@ -4,6 +4,10 @@
 2. generazione di reportistica in base ai dati inseriti con l'esecuzione di azioni
 
 <div align="center">
+<a href="https://realteamorg.github.io/screen/mezzi/mobile.inserimento.dati.png">
+  <kbd><img src="https://realteamorg.github.io/screen/mezzi/mobile.inserimento.dati.png" align="center" width="106" title="Inserimenti dati di utilizzo del mezzo per un intervento"></kbd>
+</a>
+&nbsp;
 <a href="https://realteamorg.github.io/screen/mezzi/analitica.png">
   <kbd><img src="https://realteamorg.github.io/screen/mezzi/analitica.png" align="center" width="400" title="Rapporto di utilizzo dei mezzi per interventi dei vigili del fuoco"></kbd>
 </a>
