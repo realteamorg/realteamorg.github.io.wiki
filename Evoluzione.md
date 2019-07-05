@@ -1,6 +1,7 @@
 # RealTeam 1.15 - Giugno 2019
 1. possibilita' di inserimento dati durante l'esecuzione di azioni
    - per esempio, si inseriscono chilometri e localita' con le azioni operative dei mezzi gestiti dalle squadre di intervento
+   - calcolo automatico di km percorsi, consumo, tempo speso in intervento, etc.
 2. generazione di reportistica in base ai dati inseriti con l'esecuzione di azioni
 
 <div align="center">
