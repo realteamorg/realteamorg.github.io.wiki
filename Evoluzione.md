@@ -1,7 +1,15 @@
 # RealTeam 1.15 - Giugno 2019
 1. possibilita' di inserimento dati durante l'esecuzione di azioni
-   - per esempio, si inseriscono chilometri e localita' con le azioni operative dei mezzi
+   - per esempio, si inseriscono chilometri e localita' con le azioni operative dei mezzi gestiti dalle squadre di intervento
 2. generazione di reportistica in base ai dati inseriti con l'esecuzione di azioni
+
+<div align="center">
+<a href="https://realteamorg.github.io/screen/mezzi/analitica.png">
+  <kbd><img src="https://realteamorg.github.io/screen/mezzi/analitica.png" align="center" width="400" title="Rapporto di utilizzo dei mezzi per interventi dei vigili del fuoco"></kbd>
+</a>
+<br>Clicca un'immagine per ingrandire
+</div>
+<br>
 
 # RealTeam 1.14 - Maggio 2019
 1. integrazione del reporting di applicazioni multiple
