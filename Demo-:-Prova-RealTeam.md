@@ -2,16 +2,21 @@
 
 Benvenuti alla demo live di RealTeam!
 
-Seguono le istruzioni per provare subito RealTeam. La prova richiede che abbiate a disposizione un PC, un telefono cellulare e pochi minuti del vostro tempo. Avrete una panoramica delle funzioni principali della piattaforma e dei molti scenari ed esempi di utilizzo.
+Seguono le istruzioni per provare subito RealTeam. La prova richiede che abbiate a disposizione un PC, un telefono cellulare e pochi minuti del vostro tempo. Avrete una panoramica delle funzioni principali della piattaforma e dei molti scenari ed esempi di utilizzo. Per una prova piu' efficace completate la registrazione e collegatevi alla dashboard prima di cominciare ad utilizzare RealTeam Mobile da smartphone.
 
 **Registrazione utente dallo smartphone**
-1. Dallo smartphone utilizzate un browser (Chrome, Firefox, etc.) per raggiungere RealTeam Mobile al link sotto
-   - http://realteam.it:9095/server1/cliente/demo/multipla
-2. Cliccate il link _Registrazione Utente_
-3. Compilate i campi richiesti
-4. In caso di utente gia' esistente riprovate aggiungendo il vostro anno di nascita, e.g. Marco77, Paolo65...
+1. Dallo smartphone utilizza un browser (Chrome, Firefox, etc.) per raggiungere RealTeam Mobile al link sotto
+   - http://realteam.it/server1/cliente/demo/multipla
+2. Clicca il link _Registrazione Utente_
+3. Compila i campi richiesti
+   - In caso di utente gia' esistente riprova aggiungendo il vostro anno di nascita, e.g. Marco77, Paolo65...
+   - Scegli un oggetto relativo a uno scenario di tuo interesse
+4. Una volta registrato con successo, entra con username utilizzato al punto 3
+5. Benvenuto in RealTeam Mobile!
 
 **Collegamento alla dashboard in tempo reale dal PC**
-1. Dal PC utilizzate un browser (Chrome, Firefox, etc.) per raggiungere RealTeam Dashboard al link sotto 
+1. Dal PC utilizza un browser (Chrome, Firefox, etc.) per raggiungere RealTeam Dashboard al link sotto 
    - http://realteam.it:9095/server1/cliente/demo/multipla/dashboard.jsp
-2. Entrate con username utilizzato in fase di registrazione dallo smartphone
+2. Entra con username utilizzato in fase di registrazione dallo smartphone
+3. Benvenuto in RealTeam Dashboard!
+
