@@ -16,7 +16,9 @@ Seguono le istruzioni per provare subito RealTeam. La prova richiede che abbiate
 
 **Collegamento alla dashboard in tempo reale dal PC**
 1. Dal PC utilizza un browser (Chrome, Firefox, etc.) per raggiungere RealTeam Dashboard al link sotto 
-   - http://realteam.it:9095/server1/cliente/demo/multipla/dashboard.jsp
+   - http://realteam.it/server1/cliente/demo/multipla/dashboard.jsp
 2. Entra con username utilizzato in fase di registrazione dallo smartphone
 3. Benvenuto in RealTeam Dashboard!
 
+**Inizio della prova RealTeam**
+1. La prova consiste nell'utilizzo dello smartphone 
