@@ -34,4 +34,4 @@ Contattateci per maggiori informazioni e richiedere una soluzione su misura per 
 
 realteamorg@gmail.com
 
-Un grazie dal team di  RealTeam!
+Grazie della partecipazione!
