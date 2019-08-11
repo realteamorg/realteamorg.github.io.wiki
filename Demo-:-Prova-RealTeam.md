@@ -26,6 +26,12 @@ Seguono le istruzioni per provare subito RealTeam. La prova richiede che abbiate
 
 La prova consiste nell'utilizzo dello smartphone per eseguire azioni di vario tipo e vedere gli effetti sulla dashboard. Sulla pagina principale di RealTeam Mobile vedete lo scenario e lo stato in cui vi trovate. Un volta individuato lo scenario potete trovare il corrispondente oggetto in RealTeam Dashboard su PC e seguire sulla dashboard le azioni eseguite dallo smartphone in tempo reale.
 
-Cliccando la barra nera in alto avete accesso a un menu di funzioni, in particolare _Cambia Demo_ vi permette di selezionare un diverso oggetto / scenario e eseguire le azioni corrispondenti.
+Cliccando la barra nera in alto avete accesso a un menu di funzioni, in particolare _Cambia Scenario_ vi permette di selezionare un diverso oggetto / scenario e eseguire le azioni corrispondenti.
 
-Scenario Squadra di Intervento
+La RealTeam Dashboard su PC mostra i vari scenari configurati nella demo live. Normalmente un singolo scenario e' sufficiente per soddisfare le esigenze di una applicazione, come per esempio lo scenario di collaborazione di squadra utilizzato dalle squadre di intervento... oppure lo scenario di raccolta differenziata utilizzato dalle amministrazioni comunali. In situazioni piu' complesse RealTeam puo' supportare vari scenari simultaneamente, come per esempio quando una squadra di intervento vuole gestire la operativita' dei mezzi in aggiunta a quella delle persone. RealTeam puo' soddisfare le esigenze piu' complesse nell'area di collaborazione. RealTeam semplifica la collaborazione.
+
+Contattateci per maggiori informazioni e richiedere una soluzione su misura per le vostre esigenze a
+
+realteamorg@gmail.com
+
+Un grazie dal team di  RealTeam!
