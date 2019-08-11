@@ -28,7 +28,7 @@ La prova consiste nell'utilizzo dello smartphone per eseguire azioni di vario ti
 
 Cliccando la barra nera in alto avete accesso a un menu di funzioni, in particolare _Cambia Scenario_ vi permette di selezionare un diverso oggetto / scenario e eseguire le azioni corrispondenti.
 
-La RealTeam Dashboard su PC mostra i vari scenari configurati nella demo live. Normalmente un singolo scenario e' sufficiente per soddisfare le esigenze di una applicazione, come per esempio lo scenario di collaborazione di squadra utilizzato dalle squadre di intervento... oppure lo scenario di raccolta differenziata utilizzato dalle amministrazioni comunali. In situazioni piu' complesse RealTeam puo' supportare vari scenari simultaneamente, come per esempio quando una squadra di intervento vuole gestire la operativita' dei mezzi in aggiunta a quella delle persone. RealTeam puo' soddisfare le esigenze piu' complesse nell'area di collaborazione. RealTeam semplifica la collaborazione.
+La RealTeam Dashboard su PC mostra i vari scenari configurati nella demo live. Normalmente un singolo scenario e' sufficiente per soddisfare le esigenze di una applicazione, come per esempio lo scenario di collaborazione di squadra utilizzato dalle squadre di intervento... oppure lo scenario di raccolta differenziata utilizzato dalle amministrazioni comunali. In situazioni piu' complesse RealTeam puo' supportare vari scenari simultaneamente, come per esempio quando una squadra di intervento vuole gestire la operativita' dei mezzi in aggiunta a quella delle persone. RealTeam puo' soddisfare le esigenze piu' complesse nell'area della collaborazione. RealTeam semplifica la collaborazione.
 
 Contattateci per maggiori informazioni e richiedere una soluzione su misura per le vostre esigenze a
 
