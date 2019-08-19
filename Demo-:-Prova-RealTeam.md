@@ -10,7 +10,7 @@ Seguono le istruzioni per provare subito RealTeam. La prova richiede che abbiate
    - http://realteam.it/server1/cliente/demo/multipla
 2. Clicca il link _Registrazione Utente_
 3. Compila i campi richiesti
-   - In caso di utente gia' esistente riprova aggiungendo il vostro anno di nascita, e.g. Marco77, Paolo65...
+   - In caso di utente gia' esistente riprova aggiungendo il tuo anno di nascita, e.g. Marco77, Paolo65...
    - Scegli un oggetto relativo a uno scenario di tuo interesse
 4. Una volta registrato con successo, entra con username utilizzato al punto 3
 5. Benvenuto in RealTeam Mobile!
