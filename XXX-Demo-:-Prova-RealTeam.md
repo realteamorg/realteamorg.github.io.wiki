@@ -24,13 +24,9 @@ Seguono le istruzioni per provare subito RealTeam. La prova richiede che abbiate
 
 **Prova RealTeam**
 
-La prova consiste nell'utilizzo dello smartphone per eseguire azioni di vario tipo e vedere gli effetti sulla dashboard. Sulla pagina principale di RealTeam Mobile vedete lo scenario e lo stato in cui vi trovate. Un volta individuato lo scenario potete trovare il corrispondente oggetto in RealTeam Dashboard su PC e seguire sulla dashboard le azioni eseguite dallo smartphone in tempo reale.
+La prova consiste nell'utilizzo dello smartphone per eseguire azioni di vario tipo e vedere gli effetti sulla dashboard. Sulla pagina principale di RealTeam Mobile vedete lo scenario e lo stato in cui vi trovate. Un volta individuato lo scenario potete trovare il corrispondente oggetto in RealTeam Dashboard su PC e seguire sulla dashboard le azioni eseguite dallo smartphone in tempo reale. Nelle applicazioni reali, le azioni non vengono eseguite solo dallo smartphone ma anche automaticamente in base alla programmazione dei calendari dei vari oggetti.
 
-Cliccando la barra nera in alto avete accesso a un menu di funzioni, in particolare _Cambia Scenario_ vi permette di selezionare un diverso oggetto / scenario piu' consono alle vostre esigenze e eseguire le azioni corrispondenti. 
-
-La RealTeam Dashboard su PC mostra i vari scenari configurati nella demo e riflette le vostre azioni da smartphone in tempo reale. Nelle applicazioni reali, le azioni non vengono eseguite solo dallo smartphone ma anche automaticamente in base alla programmazione dei calendari dei vari oggetti. 
-
-Normalmente un singolo scenario e' sufficiente per soddisfare le esigenze di una applicazione, come per esempio lo scenario di collaborazione di squadra utilizzato dalle squadre di intervento... oppure lo scenario di raccolta differenziata utilizzato dalle amministrazioni comunali. In situazioni piu' complesse RealTeam puo' supportare vari scenari simultaneamente, come per esempio quando una squadra di intervento vuole gestire la operativita' dei mezzi in aggiunta a quella delle persone. Questa demo mostra solo alcuni scenari, ma RealTeam puo' soddisfare le esigenze piu' complesse nell'area della collaborazione. RealTeam semplifica la collaborazione.
+Cliccando la barra nera in alto avete accesso a un menu di funzioni, in particolare _Cambia Scenario_ vi permette di selezionare un diverso oggetto / scenario piu' consono alle vostre esigenze e eseguire le azioni corrispondenti. Questa demo mostra solo alcuni scenari, ma RealTeam puo' soddisfare le esigenze piu' complesse nell'area della collaborazione. RealTeam semplifica la collaborazione! 
 
 Contattateci per maggiori informazioni e per una soluzione su misura alle vostre esigenze
 
