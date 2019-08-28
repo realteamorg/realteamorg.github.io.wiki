@@ -4,7 +4,7 @@ Benvenuti alla demo live di RealTeam!
 
 Seguono le istruzioni per provare subito RealTeam. La prova richiede che abbiate a disposizione un PC, un telefono cellulare e pochi minuti del vostro tempo. Avrete una panoramica delle funzioni principali della piattaforma e dei molti scenari ed esempi di utilizzo. Per una prova piu' efficace completate la registrazione e collegatevi alla dashboard prima di cominciare ad utilizzare RealTeam Mobile da smartphone.
 
-**Registrazione utente dallo smartphone**
+**Registrazione utente in RealTeam Mobile**
 
 1. Dallo smartphone utilizza un browser (Chrome, Firefox, etc.) per raggiungere RealTeam Mobile al link sotto
    - http://realteam.it/server1/cliente/demo/multipla
@@ -15,7 +15,7 @@ Seguono le istruzioni per provare subito RealTeam. La prova richiede che abbiate
 4. Una volta registrato con successo, entra con username utilizzato al punto 3
 5. Benvenuto in RealTeam Mobile!
 
-**Collegamento alla dashboard in tempo reale dal PC**
+**Collegamento alla RealTeam dashboard dal PC**
 
 1. Dal PC utilizza un browser (Chrome, Firefox, etc.) per raggiungere RealTeam Dashboard al link sotto 
    - http://realteam.it/server1/cliente/demo/multipla/dashboard.jsp
