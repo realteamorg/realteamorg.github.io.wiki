@@ -15,7 +15,7 @@ Seguono le istruzioni per provare subito RealTeam. La prova richiede che abbiate
 4. Una volta registrato con successo, entra con username utilizzato al punto 3
 5. Benvenuto in RealTeam Mobile!
 
-**Collegamento alla RealTeam dashboard dal PC**
+**Collegamento alla RealTeam Dashboard dal PC**
 
 1. Dal PC utilizza un browser (Chrome, Firefox, etc.) per raggiungere RealTeam Dashboard al link sotto 
    - http://realteam.it/server1/cliente/demo/multipla/dashboard.jsp
