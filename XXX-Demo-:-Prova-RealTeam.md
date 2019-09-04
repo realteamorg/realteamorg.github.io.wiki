@@ -32,7 +32,7 @@ La prova consiste nell'utilizzo dello smartphone per eseguire azioni di vario ti
 </a>
 &nbsp;
 <a href="https://realteamorg.github.io/img/multipla/demo.multipla.dashboard.800.jpg">
-  <kbd><img src="https://realteamorg.github.io/img/multipla/demo.multipla.mobile.800.jpg" align="center" width="400" title="RealTeam Dashboard Scenario Degenze"></kbd>
+  <kbd><img src="https://realteamorg.github.io/img/multipla/demo.multipla.dashboard.800.jpg" align="center" width="400" title="RealTeam Dashboard Scenario Degenze"></kbd>
 </a>
 <br>Clicca un'immagine per ingrandire
 </div>
