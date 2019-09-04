@@ -24,7 +24,7 @@ Seguono le istruzioni per provare subito RealTeam. La prova richiede che abbiate
 
 **Prova RealTeam**
 
-La prova consiste nell'utilizzo dello smartphone per eseguire azioni di vario tipo e vedere gli effetti sulla dashboard. Sulla pagina principale di RealTeam Mobile vedete lo scenario e lo stato in cui vi trovate. Un volta individuato lo scenario potete trovare il corrispondente oggetto in RealTeam Dashboard su PC e seguire sulla dashboard le azioni eseguite dallo smartphone in tempo reale. Nelle applicazioni reali, le azioni non vengono eseguite solo dallo smartphone ma anche automaticamente in base alla programmazione dei calendari dei vari oggetti.
+La prova consiste nell'utilizzo dello smartphone per eseguire azioni di vario tipo e vedere gli effetti sulla dashboard. Sulla pagina principale di RealTeam Mobile (come sotto a sinistra) vedete lo scenario e lo stato in cui vi trovate. Un volta individuato lo scenario potete trovare il corrispondente oggetto in RealTeam Dashboard su PC (come sotto a destra) e seguire sulla dashboard le azioni eseguite dallo smartphone in tempo reale. Nelle applicazioni reali, le azioni non vengono eseguite solo dallo smartphone ma anche automaticamente in base alla programmazione dei calendari dei vari oggetti.
 
 <div align="center">
 <a href="https://realteamorg.github.io/img/multipla/demo.multipla.mobile.800.jpg">
@@ -38,7 +38,7 @@ La prova consiste nell'utilizzo dello smartphone per eseguire azioni di vario ti
 </div>
 <br>
 
-Cliccando la barra nera in alto avete accesso a un menu di funzioni, in particolare _Cambia Scenario_ vi permette di selezionare un diverso oggetto / scenario piu' consono alle vostre esigenze e eseguire le azioni corrispondenti. Questa demo mostra solo alcuni scenari, ma RealTeam puo' soddisfare le esigenze piu' complesse nell'area della collaborazione. 
+Cliccando la barra nera in alto in RealTeam Mobile avete accesso a un menu di funzioni, in particolare _Cambia Scenario_ vi permette di selezionare un diverso oggetto / scenario piu' consono alle vostre esigenze e eseguire le azioni corrispondenti. Questa demo mostra solo alcuni scenari, ma RealTeam puo' soddisfare le esigenze piu' complesse nell'area della collaborazione. 
 
 RealTeam semplifica la collaborazione! 
 
