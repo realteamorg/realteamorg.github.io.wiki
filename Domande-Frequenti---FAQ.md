@@ -3,6 +3,7 @@
 [Come si pianifica una sostituzione?](#sostituzione)<br>
 [Come posso accettare la chiamata con un click?](#chiamata)<br>
 [Come si utilizza RealTeam Habitat per il Comune di Endine Gaiano?](#Endine)<br>
+[Come si cambia la squadra di una risorsa?](#cambio-squadra)<br>
 ***
 
 <a name="operativo"></a>
@@ -76,5 +77,18 @@ Si deve configurare una nuova icona del browser su smartphone come segue:
 - riceverete inoltre una notifica via email nei seguenti casi:
   - quando la differenziata va preparata in strada
   - quando inizia un evento programmato dal comune
+***
+
+<a name="cambio-squadra"></a>
+### Come si cambia la squadra di una risorsa?
+Esempio pratico: Voglio spostare la risorsa Elia dalla squadra A alla squadra B
+- accedere alla Admin app
+- accedere alla sezione `Oggetti`
+- in corrispondenza della risorsa `Elia` cliccare il bottone della matita
+   - nel campo `Squadra` sostituire `A` con `B`
+   - nel campo `JSON` sostituire `"squadra":"A"` con `"squadra":"B"`
+- infine cliccare il bottone di spunta per confermare le modifiche
+- si possono verificare le modifiche accendendo alla app del Calendario
+
 
 Buon utilizzo!
